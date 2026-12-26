@@ -1,0 +1,80 @@
+D3_EXTENSION_STARTED /content/smith-waterman/logs/extension/20261226T174240Z
+All D3 C++ and CUDA variants compiled.
+Traceback (most recent call last):
+  File "/content/smith-waterman/run_extension_stage.py", line 53, in <module>
+    assert answer==expected,(version,mode,p,n,m,answer,expected);checks+=1
+           ^^^^^^^^^^^^^^^^
+AssertionError: ('sw_skew_sequential', None, 1, 20000, 20000, (34, 10207, 3470, 489273430), (34, 10207, 3470, 489237430))
+Traceback (most recent call last):
+  File "/content/smith-waterman/extension_phase_bootstrap.py", line 6, in <module>
+    subprocess.run([sys.executable,"-u",str(r/"run_extension_stage.py")],cwd=r,check=True)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['/usr/bin/python3', '-u', '/content/smith-waterman/run_extension_stage.py']' returned non-zero exit status 1.
+D3_EXTENSION_STARTED /content/smith-waterman/logs/extension/20261226T174315Z
+All D3 C++ and CUDA variants compiled.
+PASS D3 public tests: sw_skew_sequential None
+PASS D3 public tests: sw_skew_omp None
+PASS D3 public tests: sw_skew_omp_tiled None
+PASS D3 public tests: sw_skew_cuda naive
+PASS D3 public tests: sw_skew_cuda tiled
+PASS D3 public tests: sw_skew_cuda optimized
+PASS: 384 tiny D3 comparisons against independent full-table oracle.
+PASS: 618 D3 correctness cases and four invalid-input checks.
+D3 primary benchmark repetition 1 / 5 complete.
+D3 primary benchmark repetition 2 / 5 complete.
+D3 primary benchmark repetition 3 / 5 complete.
+D3 primary benchmark repetition 4 / 5 complete.
+D3 primary benchmark repetition 5 / 5 complete.
+D3 primary medians and tile sweeps saved.
+D3 large sequential baseline 1 / 5 complete.
+D3 large sequential baseline 2 / 5 complete.
+D3 large sequential baseline 3 / 5 complete.
+D3 large sequential baseline 4 / 5 complete.
+D3 large sequential baseline 5 / 5 complete.
+D3 large CUDA repetition 1 / 5 complete.
+D3 large CUDA repetition 2 / 5 complete.
+D3 large CUDA repetition 3 / 5 complete.
+D3 large CUDA repetition 4 / 5 complete.
+D3 large CUDA repetition 5 / 5 complete.
+Traceback (most recent call last):
+  File "/content/smith-waterman/run_extension_stage.py", line 179, in <module>
+    r=run(['/usr/bin/time','-v','build/'+version,'100000','1000','5'],'D3_peak_memory',env=env)
+  File "/content/smith-waterman/run_extension_stage.py", line 18, in run
+    r=subprocess.run(command,env=used,text=True,capture_output=True,timeout=timeout)
+  File "/usr/lib/python3.13/subprocess.py", line 555, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/subprocess.py", line 1040, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                        pass_fds, cwd, env,
+                        ^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+                        gid, gids, uid, umask,
+                        ^^^^^^^^^^^^^^^^^^^^^^
+                        start_new_session, process_group)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/subprocess.py", line 1877, in _execute_child
+    self._posix_spawn(args, executable, env, restore_signals, close_fds,
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                      p2cread, p2cwrite,
+                      ^^^^^^^^^^^^^^^^^^
+                      c2pread, c2pwrite,
+                      ^^^^^^^^^^^^^^^^^^
+                      errread, errwrite)
+                      ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/subprocess.py", line 1821, in _posix_spawn
+    self.pid = os.posix_spawn(executable, args, env, **kwargs)
+               ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/usr/bin/time'
+W: Skipping acquire of configured file 'main/source/Sources' as repository 'https://r2u.stat.illinois.edu/ubuntu noble InRelease' does not seem to provide it (sources.list entry misspelt?)
+Selecting previously unselected package time.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 92808 files and directories currently installed.)
+Preparing to unpack .../time_1.9-0.2build1_amd64.deb ...
+Unpacking time (1.9-0.2build1) ...
+Setting up time (1.9-0.2build1) ...
+Processing triggers for man-db (2.12.0-4build2) ...
+D3_EXTENSION_COMPLETE {"extension": "D3 skewed dependency", "no_oral_defense_user_update": true, "correctness_cases": 618, "invalid_inputs": 4, "primary_runs": 140, "primary_size": [10000, 10000], "primary_baseline_seconds": 0.613842498, "best_cpu": {"1": {"version": "sw_skew_omp_tiled", "mode": "sheared", "threads": 1, "tile": 256, "n": 10000, "m": 10000, "id": 5, "runs": 5, "median_seconds": 0.959143851, "gcups": 0.10425964770116636, "speedup_vs_skew_sequential": 0.6399900258548392}, "2": {"version": "sw_skew_omp_tiled", "mode": "sheared", "threads": 2, "tile": 128, "n": 10000, "m": 10000, "id": 5, "runs": 5, "median_seconds": 0.991637225, "gcups": 0.10084333007970732, "speedup_vs_skew_sequential": 0.6190192164276609}}, "best_gpu": {"naive": {"version": "sw_skew_cuda", "mode": "naive", "threads": 1, "tile": 32, "n": 10000, "m": 10000, "id": 5, "runs": 5, "median_seconds": 0.113877663, "gcups": 0.8781353372170977, "speedup_vs_skew_sequential": 5.390367889794156}, "tiled": {"version": "sw_skew_cuda", "mode": "tiled", "threads": 1, "tile": 256, "n": 10000, "m": 10000, "id": 5, "runs": 5, "median_seconds": 0.03004352, "gcups": 3.3285047823956715, "speedup_vs_skew_sequential": 20.431776902307053}, "optimized": {"version": "sw_skew_cuda", "mode": "optimized", "threads": 1, "tile": 32, "n": 10000, "m": 10000, "id": 5, "runs": 5, "median_seconds": 0.028182976, "gcups": 3.548241321285588, "speedup_vs_skew_sequential": 21.780613161647658}}, "large_size": [100000, 100000], "large_expected": [96, 59061, 46932, 3023597533], "large_sequential_median_seconds": 68.090751573, "large_cuda_summary": [{"mode": "naive", "tile": 32, "n": 100000, "m": 100000, "id": 5, "runs": 5, "median_seconds": 1.361505005, "gcups": 7.344813249511338, "speedup_vs_skew_sequential": 50.011385432255544}, {"mode": "tiled", "tile": 256, "n": 100000, "m": 100000, "id": 5, "runs": 5, "median_seconds": 0.481527008, "gcups": 20.76726711869088, "speedup_vs_skew_sequential": 141.40588262289123}, {"mode": "optimized", "tile": 32, "n": 100000, "m": 100000, "id": 5, "runs": 5, "median_seconds": 0.61892041, "gcups": 16.157166314809363, "speedup_vs_skew_sequential": 110.01535976653284}], "large_gpu_runs": 15, "large_cpu_runs": 5, "schedule": "d=2*i+j; left and upper-right at d-1, above at d-2, diagonal at d-3; four rolling diagonals", "tiling": "u=i, v=i+j; rectangular tiles in the sheared grid scheduled by tile_row+tile_col; two left halo columns and a top border; invalid padding cleared but not counted", "comparison": "D3 solves a CHANGED recurrence. All D3 speedups use the D3 sequential baseline. Do not use original Smith-Waterman timings or answers as its correctness/performance baseline.", "limitations": "One Colab T4; one CPU core with two hardware threads. CPU D3 scaling uses 10000-scale medians; target-sized GPU cases and a 100000x1000 CPU memory/correctness case are separate."}

@@ -1,0 +1,151 @@
+{
+  "size": [
+    100000,
+    100000
+  ],
+  "id": 5,
+  "expected": [
+    78,
+    46088,
+    59751,
+    2289519520
+  ],
+  "measured_runs": 50,
+  "baseline_seconds": 27.505632741,
+  "selected_tile": 128,
+  "selected_mpi_block": 256,
+  "rows": [
+    {
+      "version": "sw_sequential",
+      "workers": 1,
+      "tile_or_block": 0,
+      "n": 100000,
+      "m": 100000,
+      "id": 5,
+      "runs": 5,
+      "median_seconds": 27.505632741,
+      "gcups": 0.36356189636364783,
+      "speedup": 1.0,
+      "efficiency": 1.0
+    },
+    {
+      "version": "sw_omp_diagonal",
+      "workers": 1,
+      "tile_or_block": 0,
+      "n": 100000,
+      "m": 100000,
+      "id": 5,
+      "runs": 5,
+      "median_seconds": 50.739495545,
+      "gcups": 0.19708512850962756,
+      "speedup": 0.5420951163498604,
+      "efficiency": 0.5420951163498604
+    },
+    {
+      "version": "sw_omp_diagonal",
+      "workers": 2,
+      "tile_or_block": 0,
+      "n": 100000,
+      "m": 100000,
+      "id": 5,
+      "runs": 5,
+      "median_seconds": 55.07263777,
+      "gcups": 0.18157837367011592,
+      "speedup": 0.4994428059878273,
+      "efficiency": 0.24972140299391365
+    },
+    {
+      "version": "sw_omp_tiled",
+      "workers": 1,
+      "tile_or_block": 128,
+      "n": 100000,
+      "m": 100000,
+      "id": 5,
+      "runs": 5,
+      "median_seconds": 31.618001312,
+      "gcups": 0.31627552612583054,
+      "speedup": 0.8699358466583644,
+      "efficiency": 0.8699358466583644
+    },
+    {
+      "version": "sw_omp_tiled",
+      "workers": 2,
+      "tile_or_block": 128,
+      "n": 100000,
+      "m": 100000,
+      "id": 5,
+      "runs": 5,
+      "median_seconds": 30.507625214,
+      "gcups": 0.3277869034332762,
+      "speedup": 0.9015986183145327,
+      "efficiency": 0.45079930915726635
+    },
+    {
+      "version": "sw_mpi",
+      "workers": 1,
+      "tile_or_block": 256,
+      "n": 100000,
+      "m": 100000,
+      "id": 5,
+      "runs": 5,
+      "median_seconds": 37.141476043,
+      "gcups": 0.2692407805339413,
+      "speedup": 0.740563802826677,
+      "efficiency": 0.740563802826677
+    },
+    {
+      "version": "sw_mpi",
+      "workers": 2,
+      "tile_or_block": 256,
+      "n": 100000,
+      "m": 100000,
+      "id": 5,
+      "runs": 5,
+      "median_seconds": 33.435092427,
+      "gcups": 0.29908695547450176,
+      "speedup": 0.8226575954905464,
+      "efficiency": 0.4113287977452732
+    },
+    {
+      "version": "sw_cuda_naive",
+      "workers": 1,
+      "tile_or_block": 32,
+      "n": 100000,
+      "m": 100000,
+      "id": 5,
+      "runs": 5,
+      "median_seconds": 1.094798096,
+      "gcups": 9.134104303374674,
+      "speedup": 25.123931838661143,
+      "efficiency": 25.123931838661143
+    },
+    {
+      "version": "sw_cuda_tiled",
+      "workers": 1,
+      "tile_or_block": 128,
+      "n": 100000,
+      "m": 100000,
+      "id": 5,
+      "runs": 5,
+      "median_seconds": 0.49210437,
+      "gcups": 20.320892496849805,
+      "speedup": 55.89390059876932,
+      "efficiency": 55.89390059876932
+    },
+    {
+      "version": "sw_cuda_optimized",
+      "workers": 1,
+      "tile_or_block": 128,
+      "n": 100000,
+      "m": 100000,
+      "id": 5,
+      "runs": 5,
+      "median_seconds": 0.295274353,
+      "gcups": 33.866808608331795,
+      "speedup": 93.15279996905116,
+      "efficiency": 93.15279996905116
+    }
+  ],
+  "scope": "All original-recurrence target-size CPU, MPI and CUDA medians use the final session sequential baseline; five repetitions per configuration. GPU event timing excludes context/allocation/transfers, so speedups compare computation scopes rather than whole-process wall time.",
+  "gpu_runs": 15
+}

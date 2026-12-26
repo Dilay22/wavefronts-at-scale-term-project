@@ -1,0 +1,11 @@
+best=78 i=46088 j=59751 checksum=2289519520 time=0.284015839
+Collecting data...
+Generating '/tmp/nsys-report-65ad.qdstrm'
+
+[1/1] [0%                          ] large_cuda_trace.nsys-rep
+[1/1] [0%                          ] large_cuda_trace.nsys-rep
+[1/1] [===================80%      ] large_cuda_trace.nsys-rep
+[1/1] [========================100%] large_cuda_trace.nsys-rep
+[1/1] [========================100%] large_cuda_trace.nsys-rep
+Generated:
+	/content/smith-waterman/logs/cuda/20261226T131512Z/large_cuda_trace.nsys-rep

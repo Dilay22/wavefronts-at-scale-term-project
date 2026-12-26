@@ -1,0 +1,26 @@
+CUDA C++ files and scripts written.
+CUDA stage started: /content/smith-waterman/logs/cuda/20261226T131512Z
+CUDA C++ compiled for the T4 (sm_75).
+PASS: four public cases for naive
+PASS: four public cases for tiled
+PASS: four public cases for optimized
+PASS: 192 tiny ID 5 independent-oracle comparisons.
+PASS: 306 CUDA correctness cases and three invalid CUDA configurations.
+CUDA tile benchmark repetition 1 / 5 complete.
+CUDA tile benchmark repetition 2 / 5 complete.
+CUDA tile benchmark repetition 3 / 5 complete.
+CUDA tile benchmark repetition 4 / 5 complete.
+CUDA tile benchmark repetition 5 / 5 complete.
+Best initial CUDA configurations: {"naive": {"mode": "naive", "tile": 32, "n": 10000, "m": 10000, "id": 5, "runs": 5, "median_seconds": 0.058509056, "gcups": 1.709137129130916, "speedup_vs_sequential": 4.335452378517268}, "tiled": {"mode": "tiled", "tile": 128, "n": 10000, "m": 10000, "id": 5, "runs": 5, "median_seconds": 0.015414176, "gcups": 6.487534591534442, "speedup_vs_sequential": 16.45648953275219}, "optimized": {"mode": "optimized", "tile": 128, "n": 10000, "m": 10000, "id": 5, "runs": 5, "median_seconds": 0.009340928, "gcups": 10.705574435430826, "speedup_vs_sequential": 27.156105474745125}}
+Starting 100,000 x 100,000 validation and five-repeat measurements.
+Large sequential baseline 1 / 5 complete.
+Large sequential baseline 2 / 5 complete.
+Large sequential baseline 3 / 5 complete.
+Large sequential baseline 4 / 5 complete.
+Large sequential baseline 5 / 5 complete.
+Large CUDA benchmark repetition 1 / 5 complete.
+Large CUDA benchmark repetition 2 / 5 complete.
+Large CUDA benchmark repetition 3 / 5 complete.
+Large CUDA benchmark repetition 4 / 5 complete.
+Large CUDA benchmark repetition 5 / 5 complete.
+CUDA_STAGE_COMPLETE {"correctness_cases": 306, "invalid_configurations": 3, "benchmark_runs": 65, "large_gpu_runs": 15, "large_cpu_runs": 5, "primary_size": [10000, 10000], "large_size": [100000, 100000], "large_expected": [78, 46088, 59751, 2289519520], "large_sequential_median_seconds": 26.494295366, "best_primary": {"naive": {"mode": "naive", "tile": 32, "n": 10000, "m": 10000, "id": 5, "runs": 5, "median_seconds": 0.058509056, "gcups": 1.709137129130916, "speedup_vs_sequential": 4.335452378517268}, "tiled": {"mode": "tiled", "tile": 128, "n": 10000, "m": 10000, "id": 5, "runs": 5, "median_seconds": 0.015414176, "gcups": 6.487534591534442, "speedup_vs_sequential": 16.45648953275219}, "optimized": {"mode": "optimized", "tile": 128, "n": 10000, "m": 10000, "id": 5, "runs": 5, "median_seconds": 0.009340928, "gcups": 10.705574435430826, "speedup_vs_sequential": 27.156105474745125}}, "large_summary": [{"mode": "naive", "tile": 32, "n": 100000, "m": 100000, "id": 5, "runs": 5, "median_seconds": 1.084057007, "gcups": 9.224607133598832, "speedup_vs_sequential": 24.43994660328781}, {"mode": "tiled", "tile": 128, "n": 100000, "m": 100000, "id": 5, "runs": 5, "median_seconds": 0.474630707, "gcups": 21.069011870738485, "speedup_vs_sequential": 55.82086235731057}, {"mode": "optimized", "tile": 128, "n": 100000, "m": 100000, "id": 5, "runs": 5, "median_seconds": 0.281681396, "gcups": 35.50110210331392, "speedup_vs_sequential": 94.05766849437228}], "fastest_profiled": {"mode": "optimized", "tile": 128, "n": 100000, "m": 100000, "id": 5, "runs": 5, "median_seconds": 0.281681396, "gcups": 35.50110210331392, "speedup_vs_sequential": 94.05766849437228}, "profiling": {"ncu_returncode": 0, "nsys_returncode": 0}, "naive_alignment_launches_at_100000": 199999, "timing": "CUDA event interval includes zeroing frontier buffers, partial initialization, alignment launches and final device reduction. Excludes context startup, cudaMalloc, sequence generation, sequence host-to-device transfers and final scalar device-to-host transfer. Sequential interval includes score-row allocation, alignment and result tracking. Speedups compare these computation intervals, not end-to-end application time.", "memory": "Explicit allocated device buffers are counted exactly; cudaMemGetInfo reports total device usage after computation, including context and any other device use. It is a snapshot, not a continuously sampled peak. No H table is stored or copied to the host."}

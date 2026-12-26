@@ -1,0 +1,23 @@
+Generating SQLite file /content/smith-waterman/logs/cuda/20261226T131512Z/fastest_cuda_trace.sqlite from /content/smith-waterman/logs/cuda/20261226T131512Z/fastest_cuda_trace.nsys-rep
+Processing [/content/smith-waterman/logs/cuda/20261226T131512Z/fastest_cuda_trace.sqlite] with [/opt/nvidia/nsight-compute/2025.3.1/host/target-linux-x64/reports/cuda_gpu_kern_sum.py]... 
+Time (%),Total Time (ns),Instances,Avg (ns),Med (ns),Min (ns),Max (ns),StdDev (ns),Name
+100.0,13869764,157,88342.4,85919.0,13728,93503,7449.2,"<unnamed>::tile_register_kernel(const char *, const char *, unsigned long, unsigned long, unsigned long, unsigned long, unsigned long, int *, int *, Scoring, <unnamed>::Partial *)"
+0.0,3360,1,3360.0,3360.0,3360,3360,0.0,"<unnamed>::finish_results(const <unnamed>::Partial *, unsigned long, <unnamed>::Partial *)"
+0.0,2016,1,2016.0,2016.0,2016,2016,0.0,"<unnamed>::initialize(<unnamed>::Partial *, unsigned long)"
+
+Processing [/content/smith-waterman/logs/cuda/20261226T131512Z/fastest_cuda_trace.sqlite] with [/opt/nvidia/nsight-compute/2025.3.1/host/target-linux-x64/reports/cuda_api_sum.py]... 
+Time (%),Total Time (ns),Num Calls,Avg (ns),Med (ns),Min (ns),Max (ns),StdDev (ns),Name
+91.3,165942949,7,23706135.6,2740.0,2562,165831564,62671432.1,cudaFree
+7.3,13231397,1,13231397.0,13231397.0,13231397,13231397,0.0,cudaEventSynchronize
+0.7,1195441,2,597720.5,597720.5,5087,1190354,838110.3,cudaEventRecord
+0.5,867068,159,5453.3,3681.0,3012,126522,10682.9,cudaLaunchKernel
+0.1,157334,1,157334.0,157334.0,157334,157334,0.0,cuLibraryLoadData
+0.1,135674,6,22612.3,4978.5,2834,113034,44318.5,cudaMalloc
+0.0,78633,3,26211.0,26803.0,10109,41721,15814.3,cudaMemcpy
+0.0,45898,2,22949.0,22949.0,5863,40035,24163.3,cudaMemsetAsync
+0.0,16666,159,104.8,95.0,85,586,43.8,cuKernelGetName
+0.0,9655,2,4827.5,4827.5,553,9102,6045.1,cudaEventCreate
+0.0,2104,2,1052.0,1052.0,597,1507,643.5,cudaEventDestroy
+0.0,1813,3,604.3,593.0,578,642,33.5,cuLibraryGetKernel
+0.0,1012,1,1012.0,1012.0,1012,1012,0.0,cuModuleGetLoadingMode
+

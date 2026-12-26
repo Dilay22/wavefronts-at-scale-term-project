@@ -1,0 +1,138 @@
+$ /usr/bin/python3 check_sequential.py build/sw_sequential
+sw_sequential 10 10 0
+best=4 i=3 j=5 checksum=53 time=0.000100400
+sw_sequential 1000 1000 0
+best=22 i=356 j=813 checksum=1026557 time=0.004287441
+sw_sequential 2000 3000 0
+best=24 i=1994 j=2135 checksum=6187447 time=0.024229182
+sw_sequential 20000 20000 0
+best=32 i=4969 j=18131 checksum=411094352 time=1.089070288
+sw_sequential 1 1 5
+best=0 i=1 j=1 checksum=0 time=0.000000724
+sw_sequential 1 2 5
+best=3 i=1 j=2 checksum=3 time=0.000000449
+sw_sequential 1 3 5
+best=3 i=1 j=2 checksum=3 time=0.000002105
+sw_sequential 1 4 5
+best=3 i=1 j=2 checksum=6 time=0.000002192
+sw_sequential 1 5 5
+best=3 i=1 j=2 checksum=6 time=0.000002840
+sw_sequential 1 6 5
+best=3 i=1 j=2 checksum=9 time=0.000000449
+sw_sequential 1 7 5
+best=3 i=1 j=2 checksum=9 time=0.000000543
+sw_sequential 1 8 5
+best=3 i=1 j=2 checksum=9 time=0.000002238
+sw_sequential 2 1 5
+best=3 i=2 j=1 checksum=3 time=0.000000545
+sw_sequential 2 2 5
+best=3 i=1 j=2 checksum=6 time=0.000000431
+sw_sequential 2 3 5
+best=3 i=1 j=2 checksum=6 time=0.000000540
+sw_sequential 2 4 5
+best=3 i=1 j=2 checksum=9 time=0.000000432
+sw_sequential 2 5 5
+best=3 i=1 j=2 checksum=9 time=0.000000452
+sw_sequential 2 6 5
+best=3 i=1 j=2 checksum=12 time=0.000000738
+sw_sequential 2 7 5
+best=3 i=1 j=2 checksum=12 time=0.000000465
+sw_sequential 2 8 5
+best=3 i=1 j=2 checksum=15 time=0.000000530
+sw_sequential 3 1 5
+best=3 i=2 j=1 checksum=3 time=0.000002130
+sw_sequential 3 2 5
+best=3 i=1 j=2 checksum=6 time=0.000000425
+sw_sequential 3 3 5
+best=3 i=1 j=2 checksum=6 time=0.000000509
+sw_sequential 3 4 5
+best=3 i=1 j=2 checksum=9 time=0.000000425
+sw_sequential 3 5 5
+best=3 i=1 j=2 checksum=12 time=0.000000459
+sw_sequential 3 6 5
+best=3 i=1 j=2 checksum=15 time=0.000000488
+sw_sequential 3 7 5
+best=3 i=1 j=2 checksum=18 time=0.000000523
+sw_sequential 3 8 5
+best=3 i=1 j=2 checksum=21 time=0.000000514
+sw_sequential 4 1 5
+best=3 i=2 j=1 checksum=3 time=0.000000410
+sw_sequential 4 2 5
+best=3 i=1 j=2 checksum=6 time=0.000002192
+sw_sequential 4 3 5
+best=3 i=1 j=2 checksum=6 time=0.000000517
+sw_sequential 4 4 5
+best=3 i=1 j=2 checksum=9 time=0.000000473
+sw_sequential 4 5 5
+best=3 i=1 j=2 checksum=15 time=0.000001007
+sw_sequential 4 6 5
+best=3 i=1 j=2 checksum=18 time=0.000000524
+sw_sequential 4 7 5
+best=3 i=1 j=2 checksum=24 time=0.000000561
+sw_sequential 4 8 5
+best=3 i=1 j=2 checksum=27 time=0.000000599
+sw_sequential 5 1 5
+best=3 i=2 j=1 checksum=3 time=0.000000437
+sw_sequential 5 2 5
+best=3 i=1 j=2 checksum=6 time=0.000000590
+sw_sequential 5 3 5
+best=3 i=1 j=2 checksum=9 time=0.000000519
+sw_sequential 5 4 5
+best=3 i=1 j=2 checksum=12 time=0.000002218
+sw_sequential 5 5 5
+best=3 i=1 j=2 checksum=18 time=0.000000470
+sw_sequential 5 6 5
+best=3 i=1 j=2 checksum=21 time=0.000000506
+sw_sequential 5 7 5
+best=3 i=1 j=2 checksum=27 time=0.000000557
+sw_sequential 5 8 5
+best=3 i=1 j=2 checksum=30 time=0.000002297
+sw_sequential 6 1 5
+best=3 i=2 j=1 checksum=6 time=0.000000485
+sw_sequential 6 2 5
+best=3 i=1 j=2 checksum=9 time=0.000000435
+sw_sequential 6 3 5
+best=3 i=1 j=2 checksum=12 time=0.000000453
+sw_sequential 6 4 5
+best=3 i=1 j=2 checksum=15 time=0.000000486
+sw_sequential 6 5 5
+best=3 i=1 j=2 checksum=21 time=0.000000537
+sw_sequential 6 6 5
+best=3 i=1 j=2 checksum=24 time=0.000002372
+sw_sequential 6 7 5
+best=3 i=1 j=2 checksum=30 time=0.000000592
+sw_sequential 6 8 5
+best=3 i=1 j=2 checksum=36 time=0.000000637
+sw_sequential 7 1 5
+best=3 i=2 j=1 checksum=6 time=0.000000452
+sw_sequential 7 2 5
+best=3 i=1 j=2 checksum=9 time=0.000000466
+sw_sequential 7 3 5
+best=3 i=1 j=2 checksum=12 time=0.000000406
+sw_sequential 7 4 5
+best=3 i=1 j=2 checksum=15 time=0.000000455
+sw_sequential 7 5 5
+best=3 i=1 j=2 checksum=24 time=0.000000554
+sw_sequential 7 6 5
+best=3 i=1 j=2 checksum=27 time=0.000000546
+sw_sequential 7 7 5
+best=3 i=1 j=2 checksum=36 time=0.000000667
+sw_sequential 7 8 5
+best=3 i=1 j=2 checksum=42 time=0.000000603
+sw_sequential 8 1 5
+best=3 i=2 j=1 checksum=6 time=0.000002207
+sw_sequential 8 2 5
+best=3 i=1 j=2 checksum=12 time=0.000000511
+sw_sequential 8 3 5
+best=3 i=1 j=2 checksum=15 time=0.000000520
+sw_sequential 8 4 5
+best=3 i=1 j=2 checksum=21 time=0.000000487
+sw_sequential 8 5 5
+best=3 i=1 j=2 checksum=30 time=0.000000552
+sw_sequential 8 6 5
+best=6 i=8 j=6 checksum=39 time=0.000000571
+sw_sequential 8 7 5
+best=6 i=8 j=6 checksum=48 time=0.000000649
+sw_sequential 8 8 5
+best=6 i=8 j=6 checksum=54 time=0.000000609
+PASS: 4 public cases, 64 ID 5 oracle comparisons, and 4 invalid inputs

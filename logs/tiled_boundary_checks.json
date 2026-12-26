@@ -1,0 +1,7842 @@
+[
+  {
+    "tile": 1,
+    "threads": 1,
+    "n": 1,
+    "m": 1,
+    "output": "best=0 i=1 j=1 checksum=0 time=0.000005607"
+  },
+  {
+    "tile": 1,
+    "threads": 1,
+    "n": 1,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=3 time=0.000005022"
+  },
+  {
+    "tile": 1,
+    "threads": 1,
+    "n": 1,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=3 time=0.000005213"
+  },
+  {
+    "tile": 1,
+    "threads": 1,
+    "n": 1,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000005114"
+  },
+  {
+    "tile": 1,
+    "threads": 1,
+    "n": 1,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000006859"
+  },
+  {
+    "tile": 1,
+    "threads": 1,
+    "n": 1,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000005261"
+  },
+  {
+    "tile": 1,
+    "threads": 1,
+    "n": 1,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000009271"
+  },
+  {
+    "tile": 1,
+    "threads": 1,
+    "n": 1,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000006020"
+  },
+  {
+    "tile": 1,
+    "threads": 1,
+    "n": 2,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=3 time=0.000006692"
+  },
+  {
+    "tile": 1,
+    "threads": 1,
+    "n": 2,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000006865"
+  },
+  {
+    "tile": 1,
+    "threads": 1,
+    "n": 2,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000007174"
+  },
+  {
+    "tile": 1,
+    "threads": 1,
+    "n": 2,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000008562"
+  },
+  {
+    "tile": 1,
+    "threads": 1,
+    "n": 2,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000006881"
+  },
+  {
+    "tile": 1,
+    "threads": 1,
+    "n": 2,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000005856"
+  },
+  {
+    "tile": 1,
+    "threads": 1,
+    "n": 2,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000007378"
+  },
+  {
+    "tile": 1,
+    "threads": 1,
+    "n": 2,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000005893"
+  },
+  {
+    "tile": 1,
+    "threads": 1,
+    "n": 3,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=3 time=0.000004788"
+  },
+  {
+    "tile": 1,
+    "threads": 1,
+    "n": 3,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000005457"
+  },
+  {
+    "tile": 1,
+    "threads": 1,
+    "n": 3,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000005229"
+  },
+  {
+    "tile": 1,
+    "threads": 1,
+    "n": 3,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000007758"
+  },
+  {
+    "tile": 1,
+    "threads": 1,
+    "n": 3,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000005706"
+  },
+  {
+    "tile": 1,
+    "threads": 1,
+    "n": 3,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000005843"
+  },
+  {
+    "tile": 1,
+    "threads": 1,
+    "n": 3,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=18 time=0.000014440"
+  },
+  {
+    "tile": 1,
+    "threads": 1,
+    "n": 3,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=21 time=0.000008172"
+  },
+  {
+    "tile": 1,
+    "threads": 1,
+    "n": 4,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=3 time=0.000005041"
+  },
+  {
+    "tile": 1,
+    "threads": 1,
+    "n": 4,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000005369"
+  },
+  {
+    "tile": 1,
+    "threads": 1,
+    "n": 4,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000007452"
+  },
+  {
+    "tile": 1,
+    "threads": 1,
+    "n": 4,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000009743"
+  },
+  {
+    "tile": 1,
+    "threads": 1,
+    "n": 4,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000007451"
+  },
+  {
+    "tile": 1,
+    "threads": 1,
+    "n": 4,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=18 time=0.000006417"
+  },
+  {
+    "tile": 1,
+    "threads": 1,
+    "n": 4,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=24 time=0.000008516"
+  },
+  {
+    "tile": 1,
+    "threads": 1,
+    "n": 4,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=27 time=0.000006737"
+  },
+  {
+    "tile": 1,
+    "threads": 1,
+    "n": 5,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=3 time=0.000007607"
+  },
+  {
+    "tile": 1,
+    "threads": 1,
+    "n": 5,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000005359"
+  },
+  {
+    "tile": 1,
+    "threads": 1,
+    "n": 5,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000005543"
+  },
+  {
+    "tile": 1,
+    "threads": 1,
+    "n": 5,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000005938"
+  },
+  {
+    "tile": 1,
+    "threads": 1,
+    "n": 5,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=18 time=0.000010412"
+  },
+  {
+    "tile": 1,
+    "threads": 1,
+    "n": 5,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=21 time=0.000006328"
+  },
+  {
+    "tile": 1,
+    "threads": 1,
+    "n": 5,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=27 time=0.000006685"
+  },
+  {
+    "tile": 1,
+    "threads": 1,
+    "n": 5,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=30 time=0.000007776"
+  },
+  {
+    "tile": 1,
+    "threads": 1,
+    "n": 6,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=6 time=0.000006921"
+  },
+  {
+    "tile": 1,
+    "threads": 1,
+    "n": 6,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000005400"
+  },
+  {
+    "tile": 1,
+    "threads": 1,
+    "n": 6,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000009654"
+  },
+  {
+    "tile": 1,
+    "threads": 1,
+    "n": 6,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000007854"
+  },
+  {
+    "tile": 1,
+    "threads": 1,
+    "n": 6,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=21 time=0.000007887"
+  },
+  {
+    "tile": 1,
+    "threads": 1,
+    "n": 6,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=24 time=0.000011364"
+  },
+  {
+    "tile": 1,
+    "threads": 1,
+    "n": 6,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=30 time=0.000008786"
+  },
+  {
+    "tile": 1,
+    "threads": 1,
+    "n": 6,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=36 time=0.000009023"
+  },
+  {
+    "tile": 1,
+    "threads": 1,
+    "n": 7,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=6 time=0.000006857"
+  },
+  {
+    "tile": 1,
+    "threads": 1,
+    "n": 7,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000005970"
+  },
+  {
+    "tile": 1,
+    "threads": 1,
+    "n": 7,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000007724"
+  },
+  {
+    "tile": 1,
+    "threads": 1,
+    "n": 7,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000014066"
+  },
+  {
+    "tile": 1,
+    "threads": 1,
+    "n": 7,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=24 time=0.000006608"
+  },
+  {
+    "tile": 1,
+    "threads": 1,
+    "n": 7,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=27 time=0.000006661"
+  },
+  {
+    "tile": 1,
+    "threads": 1,
+    "n": 7,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=36 time=0.000007106"
+  },
+  {
+    "tile": 1,
+    "threads": 1,
+    "n": 7,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=42 time=0.000009459"
+  },
+  {
+    "tile": 1,
+    "threads": 1,
+    "n": 8,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=6 time=0.000006924"
+  },
+  {
+    "tile": 1,
+    "threads": 1,
+    "n": 8,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000005725"
+  },
+  {
+    "tile": 1,
+    "threads": 1,
+    "n": 8,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000005912"
+  },
+  {
+    "tile": 1,
+    "threads": 1,
+    "n": 8,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=21 time=0.000009612"
+  },
+  {
+    "tile": 1,
+    "threads": 1,
+    "n": 8,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=30 time=0.000010145"
+  },
+  {
+    "tile": 1,
+    "threads": 1,
+    "n": 8,
+    "m": 6,
+    "output": "best=6 i=8 j=6 checksum=39 time=0.000009234"
+  },
+  {
+    "tile": 1,
+    "threads": 1,
+    "n": 8,
+    "m": 7,
+    "output": "best=6 i=8 j=6 checksum=48 time=0.000008161"
+  },
+  {
+    "tile": 1,
+    "threads": 1,
+    "n": 8,
+    "m": 8,
+    "output": "best=6 i=8 j=6 checksum=54 time=0.000011563"
+  },
+  {
+    "tile": 1,
+    "threads": 1,
+    "n": 63,
+    "m": 65,
+    "output": "best=21 i=8 j=35 checksum=8088 time=0.000078542"
+  },
+  {
+    "tile": 1,
+    "threads": 1,
+    "n": 65,
+    "m": 63,
+    "output": "best=21 i=8 j=35 checksum=7953 time=0.000090460"
+  },
+  {
+    "tile": 1,
+    "threads": 1,
+    "n": 129,
+    "m": 131,
+    "output": "best=24 i=102 j=51 checksum=35490 time=0.000271912"
+  },
+  {
+    "tile": 1,
+    "threads": 1,
+    "n": 131,
+    "m": 129,
+    "output": "best=24 i=102 j=51 checksum=35742 time=0.000287066"
+  },
+  {
+    "tile": 1,
+    "threads": 1,
+    "n": 1,
+    "m": 257,
+    "output": "best=3 i=1 j=2 checksum=189 time=0.000062671"
+  },
+  {
+    "tile": 1,
+    "threads": 1,
+    "n": 257,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=204 time=0.000052286"
+  },
+  {
+    "tile": 1,
+    "threads": 2,
+    "n": 1,
+    "m": 1,
+    "output": "best=0 i=1 j=1 checksum=0 time=0.000217142"
+  },
+  {
+    "tile": 1,
+    "threads": 2,
+    "n": 1,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=3 time=0.000093250"
+  },
+  {
+    "tile": 1,
+    "threads": 2,
+    "n": 1,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=3 time=0.000108198"
+  },
+  {
+    "tile": 1,
+    "threads": 2,
+    "n": 1,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000091801"
+  },
+  {
+    "tile": 1,
+    "threads": 2,
+    "n": 1,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000092526"
+  },
+  {
+    "tile": 1,
+    "threads": 2,
+    "n": 1,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000090489"
+  },
+  {
+    "tile": 1,
+    "threads": 2,
+    "n": 1,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000089291"
+  },
+  {
+    "tile": 1,
+    "threads": 2,
+    "n": 1,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000117142"
+  },
+  {
+    "tile": 1,
+    "threads": 2,
+    "n": 2,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=3 time=0.000093572"
+  },
+  {
+    "tile": 1,
+    "threads": 2,
+    "n": 2,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000094177"
+  },
+  {
+    "tile": 1,
+    "threads": 2,
+    "n": 2,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000087223"
+  },
+  {
+    "tile": 1,
+    "threads": 2,
+    "n": 2,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000109309"
+  },
+  {
+    "tile": 1,
+    "threads": 2,
+    "n": 2,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000093388"
+  },
+  {
+    "tile": 1,
+    "threads": 2,
+    "n": 2,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000096848"
+  },
+  {
+    "tile": 1,
+    "threads": 2,
+    "n": 2,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000091278"
+  },
+  {
+    "tile": 1,
+    "threads": 2,
+    "n": 2,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000088869"
+  },
+  {
+    "tile": 1,
+    "threads": 2,
+    "n": 3,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=3 time=0.000086828"
+  },
+  {
+    "tile": 1,
+    "threads": 2,
+    "n": 3,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000091723"
+  },
+  {
+    "tile": 1,
+    "threads": 2,
+    "n": 3,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000096894"
+  },
+  {
+    "tile": 1,
+    "threads": 2,
+    "n": 3,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000089503"
+  },
+  {
+    "tile": 1,
+    "threads": 2,
+    "n": 3,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000092784"
+  },
+  {
+    "tile": 1,
+    "threads": 2,
+    "n": 3,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000133230"
+  },
+  {
+    "tile": 1,
+    "threads": 2,
+    "n": 3,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=18 time=0.000127569"
+  },
+  {
+    "tile": 1,
+    "threads": 2,
+    "n": 3,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=21 time=0.000097276"
+  },
+  {
+    "tile": 1,
+    "threads": 2,
+    "n": 4,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=3 time=0.000091926"
+  },
+  {
+    "tile": 1,
+    "threads": 2,
+    "n": 4,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000092302"
+  },
+  {
+    "tile": 1,
+    "threads": 2,
+    "n": 4,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000088162"
+  },
+  {
+    "tile": 1,
+    "threads": 2,
+    "n": 4,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000113475"
+  },
+  {
+    "tile": 1,
+    "threads": 2,
+    "n": 4,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000129097"
+  },
+  {
+    "tile": 1,
+    "threads": 2,
+    "n": 4,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=18 time=0.000094776"
+  },
+  {
+    "tile": 1,
+    "threads": 2,
+    "n": 4,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=24 time=0.000095031"
+  },
+  {
+    "tile": 1,
+    "threads": 2,
+    "n": 4,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=27 time=0.000092304"
+  },
+  {
+    "tile": 1,
+    "threads": 2,
+    "n": 5,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=3 time=0.000091415"
+  },
+  {
+    "tile": 1,
+    "threads": 2,
+    "n": 5,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000100254"
+  },
+  {
+    "tile": 1,
+    "threads": 2,
+    "n": 5,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000091210"
+  },
+  {
+    "tile": 1,
+    "threads": 2,
+    "n": 5,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000094066"
+  },
+  {
+    "tile": 1,
+    "threads": 2,
+    "n": 5,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=18 time=0.000093505"
+  },
+  {
+    "tile": 1,
+    "threads": 2,
+    "n": 5,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=21 time=0.000074253"
+  },
+  {
+    "tile": 1,
+    "threads": 2,
+    "n": 5,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=27 time=0.000096355"
+  },
+  {
+    "tile": 1,
+    "threads": 2,
+    "n": 5,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=30 time=0.000096979"
+  },
+  {
+    "tile": 1,
+    "threads": 2,
+    "n": 6,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=6 time=0.000085370"
+  },
+  {
+    "tile": 1,
+    "threads": 2,
+    "n": 6,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000132706"
+  },
+  {
+    "tile": 1,
+    "threads": 2,
+    "n": 6,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000113178"
+  },
+  {
+    "tile": 1,
+    "threads": 2,
+    "n": 6,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000250073"
+  },
+  {
+    "tile": 1,
+    "threads": 2,
+    "n": 6,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=21 time=0.000115072"
+  },
+  {
+    "tile": 1,
+    "threads": 2,
+    "n": 6,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=24 time=0.000092072"
+  },
+  {
+    "tile": 1,
+    "threads": 2,
+    "n": 6,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=30 time=0.000098989"
+  },
+  {
+    "tile": 1,
+    "threads": 2,
+    "n": 6,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=36 time=0.000103005"
+  },
+  {
+    "tile": 1,
+    "threads": 2,
+    "n": 7,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=6 time=0.001607954"
+  },
+  {
+    "tile": 1,
+    "threads": 2,
+    "n": 7,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000108396"
+  },
+  {
+    "tile": 1,
+    "threads": 2,
+    "n": 7,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000097479"
+  },
+  {
+    "tile": 1,
+    "threads": 2,
+    "n": 7,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000094917"
+  },
+  {
+    "tile": 1,
+    "threads": 2,
+    "n": 7,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=24 time=0.000095416"
+  },
+  {
+    "tile": 1,
+    "threads": 2,
+    "n": 7,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=27 time=0.000108661"
+  },
+  {
+    "tile": 1,
+    "threads": 2,
+    "n": 7,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=36 time=0.000084495"
+  },
+  {
+    "tile": 1,
+    "threads": 2,
+    "n": 7,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=42 time=0.000101096"
+  },
+  {
+    "tile": 1,
+    "threads": 2,
+    "n": 8,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=6 time=0.000090220"
+  },
+  {
+    "tile": 1,
+    "threads": 2,
+    "n": 8,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000090725"
+  },
+  {
+    "tile": 1,
+    "threads": 2,
+    "n": 8,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000090844"
+  },
+  {
+    "tile": 1,
+    "threads": 2,
+    "n": 8,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=21 time=0.000112408"
+  },
+  {
+    "tile": 1,
+    "threads": 2,
+    "n": 8,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=30 time=0.000091863"
+  },
+  {
+    "tile": 1,
+    "threads": 2,
+    "n": 8,
+    "m": 6,
+    "output": "best=6 i=8 j=6 checksum=39 time=0.000097964"
+  },
+  {
+    "tile": 1,
+    "threads": 2,
+    "n": 8,
+    "m": 7,
+    "output": "best=6 i=8 j=6 checksum=48 time=0.000092205"
+  },
+  {
+    "tile": 1,
+    "threads": 2,
+    "n": 8,
+    "m": 8,
+    "output": "best=6 i=8 j=6 checksum=54 time=0.000097521"
+  },
+  {
+    "tile": 1,
+    "threads": 2,
+    "n": 63,
+    "m": 65,
+    "output": "best=21 i=8 j=35 checksum=8088 time=0.000203644"
+  },
+  {
+    "tile": 1,
+    "threads": 2,
+    "n": 65,
+    "m": 63,
+    "output": "best=21 i=8 j=35 checksum=7953 time=0.000213734"
+  },
+  {
+    "tile": 1,
+    "threads": 2,
+    "n": 129,
+    "m": 131,
+    "output": "best=24 i=102 j=51 checksum=35490 time=0.000385698"
+  },
+  {
+    "tile": 1,
+    "threads": 2,
+    "n": 131,
+    "m": 129,
+    "output": "best=24 i=102 j=51 checksum=35742 time=0.000381139"
+  },
+  {
+    "tile": 1,
+    "threads": 2,
+    "n": 1,
+    "m": 257,
+    "output": "best=3 i=1 j=2 checksum=189 time=0.000134581"
+  },
+  {
+    "tile": 1,
+    "threads": 2,
+    "n": 257,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=204 time=0.000194817"
+  },
+  {
+    "tile": 2,
+    "threads": 1,
+    "n": 1,
+    "m": 1,
+    "output": "best=0 i=1 j=1 checksum=0 time=0.000010635"
+  },
+  {
+    "tile": 2,
+    "threads": 1,
+    "n": 1,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=3 time=0.000006235"
+  },
+  {
+    "tile": 2,
+    "threads": 1,
+    "n": 1,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=3 time=0.000006077"
+  },
+  {
+    "tile": 2,
+    "threads": 1,
+    "n": 1,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000008482"
+  },
+  {
+    "tile": 2,
+    "threads": 1,
+    "n": 1,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000006473"
+  },
+  {
+    "tile": 2,
+    "threads": 1,
+    "n": 1,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000005360"
+  },
+  {
+    "tile": 2,
+    "threads": 1,
+    "n": 1,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000006658"
+  },
+  {
+    "tile": 2,
+    "threads": 1,
+    "n": 1,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000006541"
+  },
+  {
+    "tile": 2,
+    "threads": 1,
+    "n": 2,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=3 time=0.000006069"
+  },
+  {
+    "tile": 2,
+    "threads": 1,
+    "n": 2,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000007688"
+  },
+  {
+    "tile": 2,
+    "threads": 1,
+    "n": 2,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000004448"
+  },
+  {
+    "tile": 2,
+    "threads": 1,
+    "n": 2,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000008030"
+  },
+  {
+    "tile": 2,
+    "threads": 1,
+    "n": 2,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000006448"
+  },
+  {
+    "tile": 2,
+    "threads": 1,
+    "n": 2,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000004660"
+  },
+  {
+    "tile": 2,
+    "threads": 1,
+    "n": 2,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000006420"
+  },
+  {
+    "tile": 2,
+    "threads": 1,
+    "n": 2,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000007061"
+  },
+  {
+    "tile": 2,
+    "threads": 1,
+    "n": 3,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=3 time=0.000006969"
+  },
+  {
+    "tile": 2,
+    "threads": 1,
+    "n": 3,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000004603"
+  },
+  {
+    "tile": 2,
+    "threads": 1,
+    "n": 3,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000006650"
+  },
+  {
+    "tile": 2,
+    "threads": 1,
+    "n": 3,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000004954"
+  },
+  {
+    "tile": 2,
+    "threads": 1,
+    "n": 3,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000009745"
+  },
+  {
+    "tile": 2,
+    "threads": 1,
+    "n": 3,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000007588"
+  },
+  {
+    "tile": 2,
+    "threads": 1,
+    "n": 3,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=18 time=0.000008143"
+  },
+  {
+    "tile": 2,
+    "threads": 1,
+    "n": 3,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=21 time=0.000006004"
+  },
+  {
+    "tile": 2,
+    "threads": 1,
+    "n": 4,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=3 time=0.000005865"
+  },
+  {
+    "tile": 2,
+    "threads": 1,
+    "n": 4,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000006067"
+  },
+  {
+    "tile": 2,
+    "threads": 1,
+    "n": 4,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000006047"
+  },
+  {
+    "tile": 2,
+    "threads": 1,
+    "n": 4,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000008289"
+  },
+  {
+    "tile": 2,
+    "threads": 1,
+    "n": 4,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000005154"
+  },
+  {
+    "tile": 2,
+    "threads": 1,
+    "n": 4,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=18 time=0.000050366"
+  },
+  {
+    "tile": 2,
+    "threads": 1,
+    "n": 4,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=24 time=0.000006799"
+  },
+  {
+    "tile": 2,
+    "threads": 1,
+    "n": 4,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=27 time=0.000005863"
+  },
+  {
+    "tile": 2,
+    "threads": 1,
+    "n": 5,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=3 time=0.000006642"
+  },
+  {
+    "tile": 2,
+    "threads": 1,
+    "n": 5,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000005939"
+  },
+  {
+    "tile": 2,
+    "threads": 1,
+    "n": 5,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000008367"
+  },
+  {
+    "tile": 2,
+    "threads": 1,
+    "n": 5,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000005165"
+  },
+  {
+    "tile": 2,
+    "threads": 1,
+    "n": 5,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=18 time=0.000005214"
+  },
+  {
+    "tile": 2,
+    "threads": 1,
+    "n": 5,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=21 time=0.000007322"
+  },
+  {
+    "tile": 2,
+    "threads": 1,
+    "n": 5,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=27 time=0.000009250"
+  },
+  {
+    "tile": 2,
+    "threads": 1,
+    "n": 5,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=30 time=0.000008977"
+  },
+  {
+    "tile": 2,
+    "threads": 1,
+    "n": 6,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=6 time=0.000007071"
+  },
+  {
+    "tile": 2,
+    "threads": 1,
+    "n": 6,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000007945"
+  },
+  {
+    "tile": 2,
+    "threads": 1,
+    "n": 6,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000004970"
+  },
+  {
+    "tile": 2,
+    "threads": 1,
+    "n": 6,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000007271"
+  },
+  {
+    "tile": 2,
+    "threads": 1,
+    "n": 6,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=21 time=0.000007625"
+  },
+  {
+    "tile": 2,
+    "threads": 1,
+    "n": 6,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=24 time=0.000009578"
+  },
+  {
+    "tile": 2,
+    "threads": 1,
+    "n": 6,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=30 time=0.000009684"
+  },
+  {
+    "tile": 2,
+    "threads": 1,
+    "n": 6,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=36 time=0.000009074"
+  },
+  {
+    "tile": 2,
+    "threads": 1,
+    "n": 7,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=6 time=0.000008217"
+  },
+  {
+    "tile": 2,
+    "threads": 1,
+    "n": 7,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000006968"
+  },
+  {
+    "tile": 2,
+    "threads": 1,
+    "n": 7,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000005304"
+  },
+  {
+    "tile": 2,
+    "threads": 1,
+    "n": 7,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000005491"
+  },
+  {
+    "tile": 2,
+    "threads": 1,
+    "n": 7,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=24 time=0.000005835"
+  },
+  {
+    "tile": 2,
+    "threads": 1,
+    "n": 7,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=27 time=0.000007853"
+  },
+  {
+    "tile": 2,
+    "threads": 1,
+    "n": 7,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=36 time=0.000007800"
+  },
+  {
+    "tile": 2,
+    "threads": 1,
+    "n": 7,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=42 time=0.000006233"
+  },
+  {
+    "tile": 2,
+    "threads": 1,
+    "n": 8,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=6 time=0.000005389"
+  },
+  {
+    "tile": 2,
+    "threads": 1,
+    "n": 8,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000006832"
+  },
+  {
+    "tile": 2,
+    "threads": 1,
+    "n": 8,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000005301"
+  },
+  {
+    "tile": 2,
+    "threads": 1,
+    "n": 8,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=21 time=0.000005916"
+  },
+  {
+    "tile": 2,
+    "threads": 1,
+    "n": 8,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=30 time=0.000006058"
+  },
+  {
+    "tile": 2,
+    "threads": 1,
+    "n": 8,
+    "m": 6,
+    "output": "best=6 i=8 j=6 checksum=39 time=0.000009094"
+  },
+  {
+    "tile": 2,
+    "threads": 1,
+    "n": 8,
+    "m": 7,
+    "output": "best=6 i=8 j=6 checksum=48 time=0.000006187"
+  },
+  {
+    "tile": 2,
+    "threads": 1,
+    "n": 8,
+    "m": 8,
+    "output": "best=6 i=8 j=6 checksum=54 time=0.000008778"
+  },
+  {
+    "tile": 2,
+    "threads": 1,
+    "n": 63,
+    "m": 65,
+    "output": "best=21 i=8 j=35 checksum=8088 time=0.000048813"
+  },
+  {
+    "tile": 2,
+    "threads": 1,
+    "n": 65,
+    "m": 63,
+    "output": "best=21 i=8 j=35 checksum=7953 time=0.000043670"
+  },
+  {
+    "tile": 2,
+    "threads": 1,
+    "n": 129,
+    "m": 131,
+    "output": "best=24 i=102 j=51 checksum=35490 time=0.000135854"
+  },
+  {
+    "tile": 2,
+    "threads": 1,
+    "n": 131,
+    "m": 129,
+    "output": "best=24 i=102 j=51 checksum=35742 time=0.000142571"
+  },
+  {
+    "tile": 2,
+    "threads": 1,
+    "n": 1,
+    "m": 257,
+    "output": "best=3 i=1 j=2 checksum=189 time=0.000066202"
+  },
+  {
+    "tile": 2,
+    "threads": 1,
+    "n": 257,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=204 time=0.000032081"
+  },
+  {
+    "tile": 2,
+    "threads": 2,
+    "n": 1,
+    "m": 1,
+    "output": "best=0 i=1 j=1 checksum=0 time=0.000098014"
+  },
+  {
+    "tile": 2,
+    "threads": 2,
+    "n": 1,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=3 time=0.000090797"
+  },
+  {
+    "tile": 2,
+    "threads": 2,
+    "n": 1,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=3 time=0.000088814"
+  },
+  {
+    "tile": 2,
+    "threads": 2,
+    "n": 1,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000090888"
+  },
+  {
+    "tile": 2,
+    "threads": 2,
+    "n": 1,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000117609"
+  },
+  {
+    "tile": 2,
+    "threads": 2,
+    "n": 1,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000094425"
+  },
+  {
+    "tile": 2,
+    "threads": 2,
+    "n": 1,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000091957"
+  },
+  {
+    "tile": 2,
+    "threads": 2,
+    "n": 1,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000118566"
+  },
+  {
+    "tile": 2,
+    "threads": 2,
+    "n": 2,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=3 time=0.000092653"
+  },
+  {
+    "tile": 2,
+    "threads": 2,
+    "n": 2,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000093019"
+  },
+  {
+    "tile": 2,
+    "threads": 2,
+    "n": 2,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000100152"
+  },
+  {
+    "tile": 2,
+    "threads": 2,
+    "n": 2,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000088236"
+  },
+  {
+    "tile": 2,
+    "threads": 2,
+    "n": 2,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000093835"
+  },
+  {
+    "tile": 2,
+    "threads": 2,
+    "n": 2,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000091427"
+  },
+  {
+    "tile": 2,
+    "threads": 2,
+    "n": 2,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000090933"
+  },
+  {
+    "tile": 2,
+    "threads": 2,
+    "n": 2,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000090359"
+  },
+  {
+    "tile": 2,
+    "threads": 2,
+    "n": 3,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=3 time=0.000099306"
+  },
+  {
+    "tile": 2,
+    "threads": 2,
+    "n": 3,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000090597"
+  },
+  {
+    "tile": 2,
+    "threads": 2,
+    "n": 3,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000091786"
+  },
+  {
+    "tile": 2,
+    "threads": 2,
+    "n": 3,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000090163"
+  },
+  {
+    "tile": 2,
+    "threads": 2,
+    "n": 3,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000089756"
+  },
+  {
+    "tile": 2,
+    "threads": 2,
+    "n": 3,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000068942"
+  },
+  {
+    "tile": 2,
+    "threads": 2,
+    "n": 3,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=18 time=0.000091864"
+  },
+  {
+    "tile": 2,
+    "threads": 2,
+    "n": 3,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=21 time=0.000100115"
+  },
+  {
+    "tile": 2,
+    "threads": 2,
+    "n": 4,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=3 time=0.000089049"
+  },
+  {
+    "tile": 2,
+    "threads": 2,
+    "n": 4,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000099683"
+  },
+  {
+    "tile": 2,
+    "threads": 2,
+    "n": 4,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000125717"
+  },
+  {
+    "tile": 2,
+    "threads": 2,
+    "n": 4,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000107240"
+  },
+  {
+    "tile": 2,
+    "threads": 2,
+    "n": 4,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000092654"
+  },
+  {
+    "tile": 2,
+    "threads": 2,
+    "n": 4,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=18 time=0.000088126"
+  },
+  {
+    "tile": 2,
+    "threads": 2,
+    "n": 4,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=24 time=0.000089042"
+  },
+  {
+    "tile": 2,
+    "threads": 2,
+    "n": 4,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=27 time=0.004045678"
+  },
+  {
+    "tile": 2,
+    "threads": 2,
+    "n": 5,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=3 time=0.000092848"
+  },
+  {
+    "tile": 2,
+    "threads": 2,
+    "n": 5,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000090027"
+  },
+  {
+    "tile": 2,
+    "threads": 2,
+    "n": 5,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000087472"
+  },
+  {
+    "tile": 2,
+    "threads": 2,
+    "n": 5,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000120473"
+  },
+  {
+    "tile": 2,
+    "threads": 2,
+    "n": 5,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=18 time=0.000111756"
+  },
+  {
+    "tile": 2,
+    "threads": 2,
+    "n": 5,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=21 time=0.000090948"
+  },
+  {
+    "tile": 2,
+    "threads": 2,
+    "n": 5,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=27 time=0.000102950"
+  },
+  {
+    "tile": 2,
+    "threads": 2,
+    "n": 5,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=30 time=0.000091491"
+  },
+  {
+    "tile": 2,
+    "threads": 2,
+    "n": 6,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=6 time=0.000093180"
+  },
+  {
+    "tile": 2,
+    "threads": 2,
+    "n": 6,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000094265"
+  },
+  {
+    "tile": 2,
+    "threads": 2,
+    "n": 6,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000108559"
+  },
+  {
+    "tile": 2,
+    "threads": 2,
+    "n": 6,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000090213"
+  },
+  {
+    "tile": 2,
+    "threads": 2,
+    "n": 6,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=21 time=0.000090926"
+  },
+  {
+    "tile": 2,
+    "threads": 2,
+    "n": 6,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=24 time=0.000087510"
+  },
+  {
+    "tile": 2,
+    "threads": 2,
+    "n": 6,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=30 time=0.000091053"
+  },
+  {
+    "tile": 2,
+    "threads": 2,
+    "n": 6,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=36 time=0.000089934"
+  },
+  {
+    "tile": 2,
+    "threads": 2,
+    "n": 7,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=6 time=0.000093156"
+  },
+  {
+    "tile": 2,
+    "threads": 2,
+    "n": 7,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000300475"
+  },
+  {
+    "tile": 2,
+    "threads": 2,
+    "n": 7,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000094902"
+  },
+  {
+    "tile": 2,
+    "threads": 2,
+    "n": 7,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000096140"
+  },
+  {
+    "tile": 2,
+    "threads": 2,
+    "n": 7,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=24 time=0.000094460"
+  },
+  {
+    "tile": 2,
+    "threads": 2,
+    "n": 7,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=27 time=0.000091163"
+  },
+  {
+    "tile": 2,
+    "threads": 2,
+    "n": 7,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=36 time=0.000094034"
+  },
+  {
+    "tile": 2,
+    "threads": 2,
+    "n": 7,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=42 time=0.000094038"
+  },
+  {
+    "tile": 2,
+    "threads": 2,
+    "n": 8,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=6 time=0.000091819"
+  },
+  {
+    "tile": 2,
+    "threads": 2,
+    "n": 8,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000094634"
+  },
+  {
+    "tile": 2,
+    "threads": 2,
+    "n": 8,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000095290"
+  },
+  {
+    "tile": 2,
+    "threads": 2,
+    "n": 8,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=21 time=0.000067693"
+  },
+  {
+    "tile": 2,
+    "threads": 2,
+    "n": 8,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=30 time=0.000095748"
+  },
+  {
+    "tile": 2,
+    "threads": 2,
+    "n": 8,
+    "m": 6,
+    "output": "best=6 i=8 j=6 checksum=39 time=0.000106268"
+  },
+  {
+    "tile": 2,
+    "threads": 2,
+    "n": 8,
+    "m": 7,
+    "output": "best=6 i=8 j=6 checksum=48 time=0.000098954"
+  },
+  {
+    "tile": 2,
+    "threads": 2,
+    "n": 8,
+    "m": 8,
+    "output": "best=6 i=8 j=6 checksum=54 time=0.000092512"
+  },
+  {
+    "tile": 2,
+    "threads": 2,
+    "n": 63,
+    "m": 65,
+    "output": "best=21 i=8 j=35 checksum=8088 time=0.000125744"
+  },
+  {
+    "tile": 2,
+    "threads": 2,
+    "n": 65,
+    "m": 63,
+    "output": "best=21 i=8 j=35 checksum=7953 time=0.000119053"
+  },
+  {
+    "tile": 2,
+    "threads": 2,
+    "n": 129,
+    "m": 131,
+    "output": "best=24 i=102 j=51 checksum=35490 time=0.000237660"
+  },
+  {
+    "tile": 2,
+    "threads": 2,
+    "n": 131,
+    "m": 129,
+    "output": "best=24 i=102 j=51 checksum=35742 time=0.000218918"
+  },
+  {
+    "tile": 2,
+    "threads": 2,
+    "n": 1,
+    "m": 257,
+    "output": "best=3 i=1 j=2 checksum=189 time=0.000193120"
+  },
+  {
+    "tile": 2,
+    "threads": 2,
+    "n": 257,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=204 time=0.000125540"
+  },
+  {
+    "tile": 3,
+    "threads": 1,
+    "n": 1,
+    "m": 1,
+    "output": "best=0 i=1 j=1 checksum=0 time=0.000005967"
+  },
+  {
+    "tile": 3,
+    "threads": 1,
+    "n": 1,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=3 time=0.000008974"
+  },
+  {
+    "tile": 3,
+    "threads": 1,
+    "n": 1,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=3 time=0.000009010"
+  },
+  {
+    "tile": 3,
+    "threads": 1,
+    "n": 1,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000010575"
+  },
+  {
+    "tile": 3,
+    "threads": 1,
+    "n": 1,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000009077"
+  },
+  {
+    "tile": 3,
+    "threads": 1,
+    "n": 1,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000006331"
+  },
+  {
+    "tile": 3,
+    "threads": 1,
+    "n": 1,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000009246"
+  },
+  {
+    "tile": 3,
+    "threads": 1,
+    "n": 1,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000013267"
+  },
+  {
+    "tile": 3,
+    "threads": 1,
+    "n": 2,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=3 time=0.000011428"
+  },
+  {
+    "tile": 3,
+    "threads": 1,
+    "n": 2,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000008180"
+  },
+  {
+    "tile": 3,
+    "threads": 1,
+    "n": 2,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000006826"
+  },
+  {
+    "tile": 3,
+    "threads": 1,
+    "n": 2,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000011463"
+  },
+  {
+    "tile": 3,
+    "threads": 1,
+    "n": 2,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000009035"
+  },
+  {
+    "tile": 3,
+    "threads": 1,
+    "n": 2,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000009455"
+  },
+  {
+    "tile": 3,
+    "threads": 1,
+    "n": 2,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000007401"
+  },
+  {
+    "tile": 3,
+    "threads": 1,
+    "n": 2,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000011212"
+  },
+  {
+    "tile": 3,
+    "threads": 1,
+    "n": 3,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=3 time=0.000005791"
+  },
+  {
+    "tile": 3,
+    "threads": 1,
+    "n": 3,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000005023"
+  },
+  {
+    "tile": 3,
+    "threads": 1,
+    "n": 3,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000006376"
+  },
+  {
+    "tile": 3,
+    "threads": 1,
+    "n": 3,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000009112"
+  },
+  {
+    "tile": 3,
+    "threads": 1,
+    "n": 3,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000007962"
+  },
+  {
+    "tile": 3,
+    "threads": 1,
+    "n": 3,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000004519"
+  },
+  {
+    "tile": 3,
+    "threads": 1,
+    "n": 3,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=18 time=0.000005155"
+  },
+  {
+    "tile": 3,
+    "threads": 1,
+    "n": 3,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=21 time=0.000009070"
+  },
+  {
+    "tile": 3,
+    "threads": 1,
+    "n": 4,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=3 time=0.000006062"
+  },
+  {
+    "tile": 3,
+    "threads": 1,
+    "n": 4,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000006161"
+  },
+  {
+    "tile": 3,
+    "threads": 1,
+    "n": 4,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000006408"
+  },
+  {
+    "tile": 3,
+    "threads": 1,
+    "n": 4,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000006419"
+  },
+  {
+    "tile": 3,
+    "threads": 1,
+    "n": 4,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000006234"
+  },
+  {
+    "tile": 3,
+    "threads": 1,
+    "n": 4,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=18 time=0.000007132"
+  },
+  {
+    "tile": 3,
+    "threads": 1,
+    "n": 4,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=24 time=0.000005547"
+  },
+  {
+    "tile": 3,
+    "threads": 1,
+    "n": 4,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=27 time=0.000007074"
+  },
+  {
+    "tile": 3,
+    "threads": 1,
+    "n": 5,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=3 time=0.000004361"
+  },
+  {
+    "tile": 3,
+    "threads": 1,
+    "n": 5,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000004428"
+  },
+  {
+    "tile": 3,
+    "threads": 1,
+    "n": 5,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000004694"
+  },
+  {
+    "tile": 3,
+    "threads": 1,
+    "n": 5,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000006136"
+  },
+  {
+    "tile": 3,
+    "threads": 1,
+    "n": 5,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=18 time=0.000005076"
+  },
+  {
+    "tile": 3,
+    "threads": 1,
+    "n": 5,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=21 time=0.000007535"
+  },
+  {
+    "tile": 3,
+    "threads": 1,
+    "n": 5,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=27 time=0.000005885"
+  },
+  {
+    "tile": 3,
+    "threads": 1,
+    "n": 5,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=30 time=0.000007426"
+  },
+  {
+    "tile": 3,
+    "threads": 1,
+    "n": 6,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=6 time=0.000005219"
+  },
+  {
+    "tile": 3,
+    "threads": 1,
+    "n": 6,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000006407"
+  },
+  {
+    "tile": 3,
+    "threads": 1,
+    "n": 6,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000007917"
+  },
+  {
+    "tile": 3,
+    "threads": 1,
+    "n": 6,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000007606"
+  },
+  {
+    "tile": 3,
+    "threads": 1,
+    "n": 6,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=21 time=0.000005911"
+  },
+  {
+    "tile": 3,
+    "threads": 1,
+    "n": 6,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=24 time=0.000006731"
+  },
+  {
+    "tile": 3,
+    "threads": 1,
+    "n": 6,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=30 time=0.000007460"
+  },
+  {
+    "tile": 3,
+    "threads": 1,
+    "n": 6,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=36 time=0.000006394"
+  },
+  {
+    "tile": 3,
+    "threads": 1,
+    "n": 7,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=6 time=0.000006810"
+  },
+  {
+    "tile": 3,
+    "threads": 1,
+    "n": 7,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000008250"
+  },
+  {
+    "tile": 3,
+    "threads": 1,
+    "n": 7,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000005221"
+  },
+  {
+    "tile": 3,
+    "threads": 1,
+    "n": 7,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000005780"
+  },
+  {
+    "tile": 3,
+    "threads": 1,
+    "n": 7,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=24 time=0.000007336"
+  },
+  {
+    "tile": 3,
+    "threads": 1,
+    "n": 7,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=27 time=0.000008424"
+  },
+  {
+    "tile": 3,
+    "threads": 1,
+    "n": 7,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=36 time=0.000007298"
+  },
+  {
+    "tile": 3,
+    "threads": 1,
+    "n": 7,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=42 time=0.000007847"
+  },
+  {
+    "tile": 3,
+    "threads": 1,
+    "n": 8,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=6 time=0.000005071"
+  },
+  {
+    "tile": 3,
+    "threads": 1,
+    "n": 8,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000004915"
+  },
+  {
+    "tile": 3,
+    "threads": 1,
+    "n": 8,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000007410"
+  },
+  {
+    "tile": 3,
+    "threads": 1,
+    "n": 8,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=21 time=0.000007119"
+  },
+  {
+    "tile": 3,
+    "threads": 1,
+    "n": 8,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=30 time=0.000009440"
+  },
+  {
+    "tile": 3,
+    "threads": 1,
+    "n": 8,
+    "m": 6,
+    "output": "best=6 i=8 j=6 checksum=39 time=0.000006621"
+  },
+  {
+    "tile": 3,
+    "threads": 1,
+    "n": 8,
+    "m": 7,
+    "output": "best=6 i=8 j=6 checksum=48 time=0.000007409"
+  },
+  {
+    "tile": 3,
+    "threads": 1,
+    "n": 8,
+    "m": 8,
+    "output": "best=6 i=8 j=6 checksum=54 time=0.000008694"
+  },
+  {
+    "tile": 3,
+    "threads": 1,
+    "n": 63,
+    "m": 65,
+    "output": "best=21 i=8 j=35 checksum=8088 time=0.000032828"
+  },
+  {
+    "tile": 3,
+    "threads": 1,
+    "n": 65,
+    "m": 63,
+    "output": "best=21 i=8 j=35 checksum=7953 time=0.000032746"
+  },
+  {
+    "tile": 3,
+    "threads": 1,
+    "n": 129,
+    "m": 131,
+    "output": "best=24 i=102 j=51 checksum=35490 time=0.000175822"
+  },
+  {
+    "tile": 3,
+    "threads": 1,
+    "n": 131,
+    "m": 129,
+    "output": "best=24 i=102 j=51 checksum=35742 time=0.000110297"
+  },
+  {
+    "tile": 3,
+    "threads": 1,
+    "n": 1,
+    "m": 257,
+    "output": "best=3 i=1 j=2 checksum=189 time=0.000019966"
+  },
+  {
+    "tile": 3,
+    "threads": 1,
+    "n": 257,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=204 time=0.000023589"
+  },
+  {
+    "tile": 3,
+    "threads": 2,
+    "n": 1,
+    "m": 1,
+    "output": "best=0 i=1 j=1 checksum=0 time=0.000093570"
+  },
+  {
+    "tile": 3,
+    "threads": 2,
+    "n": 1,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=3 time=0.000104332"
+  },
+  {
+    "tile": 3,
+    "threads": 2,
+    "n": 1,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=3 time=0.000102551"
+  },
+  {
+    "tile": 3,
+    "threads": 2,
+    "n": 1,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000092327"
+  },
+  {
+    "tile": 3,
+    "threads": 2,
+    "n": 1,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000097391"
+  },
+  {
+    "tile": 3,
+    "threads": 2,
+    "n": 1,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000087261"
+  },
+  {
+    "tile": 3,
+    "threads": 2,
+    "n": 1,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000160890"
+  },
+  {
+    "tile": 3,
+    "threads": 2,
+    "n": 1,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000125417"
+  },
+  {
+    "tile": 3,
+    "threads": 2,
+    "n": 2,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=3 time=0.000095375"
+  },
+  {
+    "tile": 3,
+    "threads": 2,
+    "n": 2,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000089280"
+  },
+  {
+    "tile": 3,
+    "threads": 2,
+    "n": 2,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000092541"
+  },
+  {
+    "tile": 3,
+    "threads": 2,
+    "n": 2,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000095583"
+  },
+  {
+    "tile": 3,
+    "threads": 2,
+    "n": 2,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000093269"
+  },
+  {
+    "tile": 3,
+    "threads": 2,
+    "n": 2,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000089893"
+  },
+  {
+    "tile": 3,
+    "threads": 2,
+    "n": 2,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000096924"
+  },
+  {
+    "tile": 3,
+    "threads": 2,
+    "n": 2,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000102707"
+  },
+  {
+    "tile": 3,
+    "threads": 2,
+    "n": 3,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=3 time=0.000091437"
+  },
+  {
+    "tile": 3,
+    "threads": 2,
+    "n": 3,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000090578"
+  },
+  {
+    "tile": 3,
+    "threads": 2,
+    "n": 3,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000092053"
+  },
+  {
+    "tile": 3,
+    "threads": 2,
+    "n": 3,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000090445"
+  },
+  {
+    "tile": 3,
+    "threads": 2,
+    "n": 3,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000103222"
+  },
+  {
+    "tile": 3,
+    "threads": 2,
+    "n": 3,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000091292"
+  },
+  {
+    "tile": 3,
+    "threads": 2,
+    "n": 3,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=18 time=0.000095031"
+  },
+  {
+    "tile": 3,
+    "threads": 2,
+    "n": 3,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=21 time=0.000090683"
+  },
+  {
+    "tile": 3,
+    "threads": 2,
+    "n": 4,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=3 time=0.000093799"
+  },
+  {
+    "tile": 3,
+    "threads": 2,
+    "n": 4,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000106585"
+  },
+  {
+    "tile": 3,
+    "threads": 2,
+    "n": 4,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000106963"
+  },
+  {
+    "tile": 3,
+    "threads": 2,
+    "n": 4,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000103514"
+  },
+  {
+    "tile": 3,
+    "threads": 2,
+    "n": 4,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000095714"
+  },
+  {
+    "tile": 3,
+    "threads": 2,
+    "n": 4,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=18 time=0.000094065"
+  },
+  {
+    "tile": 3,
+    "threads": 2,
+    "n": 4,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=24 time=0.000088669"
+  },
+  {
+    "tile": 3,
+    "threads": 2,
+    "n": 4,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=27 time=0.000088579"
+  },
+  {
+    "tile": 3,
+    "threads": 2,
+    "n": 5,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=3 time=0.000090337"
+  },
+  {
+    "tile": 3,
+    "threads": 2,
+    "n": 5,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000086982"
+  },
+  {
+    "tile": 3,
+    "threads": 2,
+    "n": 5,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000094738"
+  },
+  {
+    "tile": 3,
+    "threads": 2,
+    "n": 5,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000114541"
+  },
+  {
+    "tile": 3,
+    "threads": 2,
+    "n": 5,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=18 time=0.000101833"
+  },
+  {
+    "tile": 3,
+    "threads": 2,
+    "n": 5,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=21 time=0.000089592"
+  },
+  {
+    "tile": 3,
+    "threads": 2,
+    "n": 5,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=27 time=0.000096654"
+  },
+  {
+    "tile": 3,
+    "threads": 2,
+    "n": 5,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=30 time=0.000088757"
+  },
+  {
+    "tile": 3,
+    "threads": 2,
+    "n": 6,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=6 time=0.000097056"
+  },
+  {
+    "tile": 3,
+    "threads": 2,
+    "n": 6,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000088046"
+  },
+  {
+    "tile": 3,
+    "threads": 2,
+    "n": 6,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000120906"
+  },
+  {
+    "tile": 3,
+    "threads": 2,
+    "n": 6,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000096842"
+  },
+  {
+    "tile": 3,
+    "threads": 2,
+    "n": 6,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=21 time=0.000090426"
+  },
+  {
+    "tile": 3,
+    "threads": 2,
+    "n": 6,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=24 time=0.000087802"
+  },
+  {
+    "tile": 3,
+    "threads": 2,
+    "n": 6,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=30 time=0.000070965"
+  },
+  {
+    "tile": 3,
+    "threads": 2,
+    "n": 6,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=36 time=0.000096410"
+  },
+  {
+    "tile": 3,
+    "threads": 2,
+    "n": 7,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=6 time=0.000103446"
+  },
+  {
+    "tile": 3,
+    "threads": 2,
+    "n": 7,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000094098"
+  },
+  {
+    "tile": 3,
+    "threads": 2,
+    "n": 7,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000088564"
+  },
+  {
+    "tile": 3,
+    "threads": 2,
+    "n": 7,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000089578"
+  },
+  {
+    "tile": 3,
+    "threads": 2,
+    "n": 7,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=24 time=0.000110907"
+  },
+  {
+    "tile": 3,
+    "threads": 2,
+    "n": 7,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=27 time=0.000094489"
+  },
+  {
+    "tile": 3,
+    "threads": 2,
+    "n": 7,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=36 time=0.000093561"
+  },
+  {
+    "tile": 3,
+    "threads": 2,
+    "n": 7,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=42 time=0.000092220"
+  },
+  {
+    "tile": 3,
+    "threads": 2,
+    "n": 8,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=6 time=0.000088878"
+  },
+  {
+    "tile": 3,
+    "threads": 2,
+    "n": 8,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000104814"
+  },
+  {
+    "tile": 3,
+    "threads": 2,
+    "n": 8,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000101126"
+  },
+  {
+    "tile": 3,
+    "threads": 2,
+    "n": 8,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=21 time=0.000094021"
+  },
+  {
+    "tile": 3,
+    "threads": 2,
+    "n": 8,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=30 time=0.000086830"
+  },
+  {
+    "tile": 3,
+    "threads": 2,
+    "n": 8,
+    "m": 6,
+    "output": "best=6 i=8 j=6 checksum=39 time=0.000085206"
+  },
+  {
+    "tile": 3,
+    "threads": 2,
+    "n": 8,
+    "m": 7,
+    "output": "best=6 i=8 j=6 checksum=48 time=0.000110807"
+  },
+  {
+    "tile": 3,
+    "threads": 2,
+    "n": 8,
+    "m": 8,
+    "output": "best=6 i=8 j=6 checksum=54 time=0.000109496"
+  },
+  {
+    "tile": 3,
+    "threads": 2,
+    "n": 63,
+    "m": 65,
+    "output": "best=21 i=8 j=35 checksum=8088 time=0.000115912"
+  },
+  {
+    "tile": 3,
+    "threads": 2,
+    "n": 65,
+    "m": 63,
+    "output": "best=21 i=8 j=35 checksum=7953 time=0.000108859"
+  },
+  {
+    "tile": 3,
+    "threads": 2,
+    "n": 129,
+    "m": 131,
+    "output": "best=24 i=102 j=51 checksum=35490 time=0.000178521"
+  },
+  {
+    "tile": 3,
+    "threads": 2,
+    "n": 131,
+    "m": 129,
+    "output": "best=24 i=102 j=51 checksum=35742 time=0.000203821"
+  },
+  {
+    "tile": 3,
+    "threads": 2,
+    "n": 1,
+    "m": 257,
+    "output": "best=3 i=1 j=2 checksum=189 time=0.000110696"
+  },
+  {
+    "tile": 3,
+    "threads": 2,
+    "n": 257,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=204 time=0.000106382"
+  },
+  {
+    "tile": 7,
+    "threads": 1,
+    "n": 1,
+    "m": 1,
+    "output": "best=0 i=1 j=1 checksum=0 time=0.000005720"
+  },
+  {
+    "tile": 7,
+    "threads": 1,
+    "n": 1,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=3 time=0.000005762"
+  },
+  {
+    "tile": 7,
+    "threads": 1,
+    "n": 1,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=3 time=0.000005911"
+  },
+  {
+    "tile": 7,
+    "threads": 1,
+    "n": 1,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000005049"
+  },
+  {
+    "tile": 7,
+    "threads": 1,
+    "n": 1,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000005656"
+  },
+  {
+    "tile": 7,
+    "threads": 1,
+    "n": 1,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000006514"
+  },
+  {
+    "tile": 7,
+    "threads": 1,
+    "n": 1,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000006443"
+  },
+  {
+    "tile": 7,
+    "threads": 1,
+    "n": 1,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000005255"
+  },
+  {
+    "tile": 7,
+    "threads": 1,
+    "n": 2,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=3 time=0.000005910"
+  },
+  {
+    "tile": 7,
+    "threads": 1,
+    "n": 2,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000008185"
+  },
+  {
+    "tile": 7,
+    "threads": 1,
+    "n": 2,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000008437"
+  },
+  {
+    "tile": 7,
+    "threads": 1,
+    "n": 2,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000009411"
+  },
+  {
+    "tile": 7,
+    "threads": 1,
+    "n": 2,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000008345"
+  },
+  {
+    "tile": 7,
+    "threads": 1,
+    "n": 2,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000009157"
+  },
+  {
+    "tile": 7,
+    "threads": 1,
+    "n": 2,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000009406"
+  },
+  {
+    "tile": 7,
+    "threads": 1,
+    "n": 2,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000008765"
+  },
+  {
+    "tile": 7,
+    "threads": 1,
+    "n": 3,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=3 time=0.000009669"
+  },
+  {
+    "tile": 7,
+    "threads": 1,
+    "n": 3,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000005906"
+  },
+  {
+    "tile": 7,
+    "threads": 1,
+    "n": 3,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000008272"
+  },
+  {
+    "tile": 7,
+    "threads": 1,
+    "n": 3,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000009262"
+  },
+  {
+    "tile": 7,
+    "threads": 1,
+    "n": 3,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000006361"
+  },
+  {
+    "tile": 7,
+    "threads": 1,
+    "n": 3,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000008725"
+  },
+  {
+    "tile": 7,
+    "threads": 1,
+    "n": 3,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=18 time=0.000006843"
+  },
+  {
+    "tile": 7,
+    "threads": 1,
+    "n": 3,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=21 time=0.000012568"
+  },
+  {
+    "tile": 7,
+    "threads": 1,
+    "n": 4,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=3 time=0.000011491"
+  },
+  {
+    "tile": 7,
+    "threads": 1,
+    "n": 4,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000005765"
+  },
+  {
+    "tile": 7,
+    "threads": 1,
+    "n": 4,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000011118"
+  },
+  {
+    "tile": 7,
+    "threads": 1,
+    "n": 4,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000088055"
+  },
+  {
+    "tile": 7,
+    "threads": 1,
+    "n": 4,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000010274"
+  },
+  {
+    "tile": 7,
+    "threads": 1,
+    "n": 4,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=18 time=0.000006245"
+  },
+  {
+    "tile": 7,
+    "threads": 1,
+    "n": 4,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=24 time=0.000006613"
+  },
+  {
+    "tile": 7,
+    "threads": 1,
+    "n": 4,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=27 time=0.000006867"
+  },
+  {
+    "tile": 7,
+    "threads": 1,
+    "n": 5,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=3 time=0.000006125"
+  },
+  {
+    "tile": 7,
+    "threads": 1,
+    "n": 5,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000008447"
+  },
+  {
+    "tile": 7,
+    "threads": 1,
+    "n": 5,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000006729"
+  },
+  {
+    "tile": 7,
+    "threads": 1,
+    "n": 5,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000008583"
+  },
+  {
+    "tile": 7,
+    "threads": 1,
+    "n": 5,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=18 time=0.000009011"
+  },
+  {
+    "tile": 7,
+    "threads": 1,
+    "n": 5,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=21 time=0.000009552"
+  },
+  {
+    "tile": 7,
+    "threads": 1,
+    "n": 5,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=27 time=0.000006624"
+  },
+  {
+    "tile": 7,
+    "threads": 1,
+    "n": 5,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=30 time=0.000006640"
+  },
+  {
+    "tile": 7,
+    "threads": 1,
+    "n": 6,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=6 time=0.000005975"
+  },
+  {
+    "tile": 7,
+    "threads": 1,
+    "n": 6,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000005984"
+  },
+  {
+    "tile": 7,
+    "threads": 1,
+    "n": 6,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000008574"
+  },
+  {
+    "tile": 7,
+    "threads": 1,
+    "n": 6,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000006291"
+  },
+  {
+    "tile": 7,
+    "threads": 1,
+    "n": 6,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=21 time=0.000006018"
+  },
+  {
+    "tile": 7,
+    "threads": 1,
+    "n": 6,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=24 time=0.000011326"
+  },
+  {
+    "tile": 7,
+    "threads": 1,
+    "n": 6,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=30 time=0.000006934"
+  },
+  {
+    "tile": 7,
+    "threads": 1,
+    "n": 6,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=36 time=0.000007865"
+  },
+  {
+    "tile": 7,
+    "threads": 1,
+    "n": 7,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=6 time=0.000009397"
+  },
+  {
+    "tile": 7,
+    "threads": 1,
+    "n": 7,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000010604"
+  },
+  {
+    "tile": 7,
+    "threads": 1,
+    "n": 7,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000007262"
+  },
+  {
+    "tile": 7,
+    "threads": 1,
+    "n": 7,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000011138"
+  },
+  {
+    "tile": 7,
+    "threads": 1,
+    "n": 7,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=24 time=0.000006443"
+  },
+  {
+    "tile": 7,
+    "threads": 1,
+    "n": 7,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=27 time=0.000006994"
+  },
+  {
+    "tile": 7,
+    "threads": 1,
+    "n": 7,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=36 time=0.000006520"
+  },
+  {
+    "tile": 7,
+    "threads": 1,
+    "n": 7,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=42 time=0.000009386"
+  },
+  {
+    "tile": 7,
+    "threads": 1,
+    "n": 8,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=6 time=0.000010633"
+  },
+  {
+    "tile": 7,
+    "threads": 1,
+    "n": 8,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000006491"
+  },
+  {
+    "tile": 7,
+    "threads": 1,
+    "n": 8,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000009217"
+  },
+  {
+    "tile": 7,
+    "threads": 1,
+    "n": 8,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=21 time=0.000010753"
+  },
+  {
+    "tile": 7,
+    "threads": 1,
+    "n": 8,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=30 time=0.000011804"
+  },
+  {
+    "tile": 7,
+    "threads": 1,
+    "n": 8,
+    "m": 6,
+    "output": "best=6 i=8 j=6 checksum=39 time=0.000007452"
+  },
+  {
+    "tile": 7,
+    "threads": 1,
+    "n": 8,
+    "m": 7,
+    "output": "best=6 i=8 j=6 checksum=48 time=0.000009217"
+  },
+  {
+    "tile": 7,
+    "threads": 1,
+    "n": 8,
+    "m": 8,
+    "output": "best=6 i=8 j=6 checksum=54 time=0.000012760"
+  },
+  {
+    "tile": 7,
+    "threads": 1,
+    "n": 63,
+    "m": 65,
+    "output": "best=21 i=8 j=35 checksum=8088 time=0.000033927"
+  },
+  {
+    "tile": 7,
+    "threads": 1,
+    "n": 65,
+    "m": 63,
+    "output": "best=21 i=8 j=35 checksum=7953 time=0.000080499"
+  },
+  {
+    "tile": 7,
+    "threads": 1,
+    "n": 129,
+    "m": 131,
+    "output": "best=24 i=102 j=51 checksum=35490 time=0.000113008"
+  },
+  {
+    "tile": 7,
+    "threads": 1,
+    "n": 131,
+    "m": 129,
+    "output": "best=24 i=102 j=51 checksum=35742 time=0.000187184"
+  },
+  {
+    "tile": 7,
+    "threads": 1,
+    "n": 1,
+    "m": 257,
+    "output": "best=3 i=1 j=2 checksum=189 time=0.000024932"
+  },
+  {
+    "tile": 7,
+    "threads": 1,
+    "n": 257,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=204 time=0.000023392"
+  },
+  {
+    "tile": 7,
+    "threads": 2,
+    "n": 1,
+    "m": 1,
+    "output": "best=0 i=1 j=1 checksum=0 time=0.006269329"
+  },
+  {
+    "tile": 7,
+    "threads": 2,
+    "n": 1,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=3 time=0.005955375"
+  },
+  {
+    "tile": 7,
+    "threads": 2,
+    "n": 1,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=3 time=0.007968958"
+  },
+  {
+    "tile": 7,
+    "threads": 2,
+    "n": 1,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.006024756"
+  },
+  {
+    "tile": 7,
+    "threads": 2,
+    "n": 1,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000115485"
+  },
+  {
+    "tile": 7,
+    "threads": 2,
+    "n": 1,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.004307650"
+  },
+  {
+    "tile": 7,
+    "threads": 2,
+    "n": 1,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000104271"
+  },
+  {
+    "tile": 7,
+    "threads": 2,
+    "n": 1,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000121171"
+  },
+  {
+    "tile": 7,
+    "threads": 2,
+    "n": 2,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=3 time=0.000111064"
+  },
+  {
+    "tile": 7,
+    "threads": 2,
+    "n": 2,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.010277631"
+  },
+  {
+    "tile": 7,
+    "threads": 2,
+    "n": 2,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.007750155"
+  },
+  {
+    "tile": 7,
+    "threads": 2,
+    "n": 2,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.005970625"
+  },
+  {
+    "tile": 7,
+    "threads": 2,
+    "n": 2,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.005936363"
+  },
+  {
+    "tile": 7,
+    "threads": 2,
+    "n": 2,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.005973316"
+  },
+  {
+    "tile": 7,
+    "threads": 2,
+    "n": 2,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.005974382"
+  },
+  {
+    "tile": 7,
+    "threads": 2,
+    "n": 2,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.009814663"
+  },
+  {
+    "tile": 7,
+    "threads": 2,
+    "n": 3,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=3 time=0.006059880"
+  },
+  {
+    "tile": 7,
+    "threads": 2,
+    "n": 3,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.007825245"
+  },
+  {
+    "tile": 7,
+    "threads": 2,
+    "n": 3,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.005989112"
+  },
+  {
+    "tile": 7,
+    "threads": 2,
+    "n": 3,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.006901374"
+  },
+  {
+    "tile": 7,
+    "threads": 2,
+    "n": 3,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.006970517"
+  },
+  {
+    "tile": 7,
+    "threads": 2,
+    "n": 3,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.008992027"
+  },
+  {
+    "tile": 7,
+    "threads": 2,
+    "n": 3,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=18 time=0.002045735"
+  },
+  {
+    "tile": 7,
+    "threads": 2,
+    "n": 3,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=21 time=0.000093364"
+  },
+  {
+    "tile": 7,
+    "threads": 2,
+    "n": 4,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=3 time=0.005617463"
+  },
+  {
+    "tile": 7,
+    "threads": 2,
+    "n": 4,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.004813735"
+  },
+  {
+    "tile": 7,
+    "threads": 2,
+    "n": 4,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.005818827"
+  },
+  {
+    "tile": 7,
+    "threads": 2,
+    "n": 4,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.005962371"
+  },
+  {
+    "tile": 7,
+    "threads": 2,
+    "n": 4,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.005766189"
+  },
+  {
+    "tile": 7,
+    "threads": 2,
+    "n": 4,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=18 time=0.005893529"
+  },
+  {
+    "tile": 7,
+    "threads": 2,
+    "n": 4,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=24 time=0.005685388"
+  },
+  {
+    "tile": 7,
+    "threads": 2,
+    "n": 4,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=27 time=0.010003756"
+  },
+  {
+    "tile": 7,
+    "threads": 2,
+    "n": 5,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=3 time=0.005835758"
+  },
+  {
+    "tile": 7,
+    "threads": 2,
+    "n": 5,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.008022187"
+  },
+  {
+    "tile": 7,
+    "threads": 2,
+    "n": 5,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.005930837"
+  },
+  {
+    "tile": 7,
+    "threads": 2,
+    "n": 5,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.005981650"
+  },
+  {
+    "tile": 7,
+    "threads": 2,
+    "n": 5,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=18 time=0.005993001"
+  },
+  {
+    "tile": 7,
+    "threads": 2,
+    "n": 5,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=21 time=0.005982268"
+  },
+  {
+    "tile": 7,
+    "threads": 2,
+    "n": 5,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=27 time=0.007772348"
+  },
+  {
+    "tile": 7,
+    "threads": 2,
+    "n": 5,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=30 time=0.007659327"
+  },
+  {
+    "tile": 7,
+    "threads": 2,
+    "n": 6,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=6 time=0.007881157"
+  },
+  {
+    "tile": 7,
+    "threads": 2,
+    "n": 6,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.007879461"
+  },
+  {
+    "tile": 7,
+    "threads": 2,
+    "n": 6,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.006922349"
+  },
+  {
+    "tile": 7,
+    "threads": 2,
+    "n": 6,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.007720011"
+  },
+  {
+    "tile": 7,
+    "threads": 2,
+    "n": 6,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=21 time=0.007789405"
+  },
+  {
+    "tile": 7,
+    "threads": 2,
+    "n": 6,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=24 time=0.007859147"
+  },
+  {
+    "tile": 7,
+    "threads": 2,
+    "n": 6,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=30 time=0.007972181"
+  },
+  {
+    "tile": 7,
+    "threads": 2,
+    "n": 6,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=36 time=0.007851274"
+  },
+  {
+    "tile": 7,
+    "threads": 2,
+    "n": 7,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=6 time=0.007983001"
+  },
+  {
+    "tile": 7,
+    "threads": 2,
+    "n": 7,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.007933788"
+  },
+  {
+    "tile": 7,
+    "threads": 2,
+    "n": 7,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.006925187"
+  },
+  {
+    "tile": 7,
+    "threads": 2,
+    "n": 7,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.006795201"
+  },
+  {
+    "tile": 7,
+    "threads": 2,
+    "n": 7,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=24 time=0.006974832"
+  },
+  {
+    "tile": 7,
+    "threads": 2,
+    "n": 7,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=27 time=0.007953925"
+  },
+  {
+    "tile": 7,
+    "threads": 2,
+    "n": 7,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=36 time=0.007972219"
+  },
+  {
+    "tile": 7,
+    "threads": 2,
+    "n": 7,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=42 time=0.007017442"
+  },
+  {
+    "tile": 7,
+    "threads": 2,
+    "n": 8,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=6 time=0.007977523"
+  },
+  {
+    "tile": 7,
+    "threads": 2,
+    "n": 8,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.007986269"
+  },
+  {
+    "tile": 7,
+    "threads": 2,
+    "n": 8,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.008043566"
+  },
+  {
+    "tile": 7,
+    "threads": 2,
+    "n": 8,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=21 time=0.007047192"
+  },
+  {
+    "tile": 7,
+    "threads": 2,
+    "n": 8,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=30 time=0.007989582"
+  },
+  {
+    "tile": 7,
+    "threads": 2,
+    "n": 8,
+    "m": 6,
+    "output": "best=6 i=8 j=6 checksum=39 time=0.007749615"
+  },
+  {
+    "tile": 7,
+    "threads": 2,
+    "n": 8,
+    "m": 7,
+    "output": "best=6 i=8 j=6 checksum=48 time=0.006969038"
+  },
+  {
+    "tile": 7,
+    "threads": 2,
+    "n": 8,
+    "m": 8,
+    "output": "best=6 i=8 j=6 checksum=54 time=0.011790666"
+  },
+  {
+    "tile": 7,
+    "threads": 2,
+    "n": 63,
+    "m": 65,
+    "output": "best=21 i=8 j=35 checksum=8088 time=0.035987309"
+  },
+  {
+    "tile": 7,
+    "threads": 2,
+    "n": 65,
+    "m": 63,
+    "output": "best=21 i=8 j=35 checksum=7953 time=0.042999016"
+  },
+  {
+    "tile": 7,
+    "threads": 2,
+    "n": 129,
+    "m": 131,
+    "output": "best=24 i=102 j=51 checksum=35490 time=0.081655631"
+  },
+  {
+    "tile": 7,
+    "threads": 2,
+    "n": 131,
+    "m": 129,
+    "output": "best=24 i=102 j=51 checksum=35742 time=0.075491199"
+  },
+  {
+    "tile": 7,
+    "threads": 2,
+    "n": 1,
+    "m": 257,
+    "output": "best=3 i=1 j=2 checksum=189 time=0.064719741"
+  },
+  {
+    "tile": 7,
+    "threads": 2,
+    "n": 257,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=204 time=0.066204691"
+  },
+  {
+    "tile": 16,
+    "threads": 1,
+    "n": 1,
+    "m": 1,
+    "output": "best=0 i=1 j=1 checksum=0 time=0.000007729"
+  },
+  {
+    "tile": 16,
+    "threads": 1,
+    "n": 1,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=3 time=0.000005896"
+  },
+  {
+    "tile": 16,
+    "threads": 1,
+    "n": 1,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=3 time=0.000009828"
+  },
+  {
+    "tile": 16,
+    "threads": 1,
+    "n": 1,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000010514"
+  },
+  {
+    "tile": 16,
+    "threads": 1,
+    "n": 1,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000006653"
+  },
+  {
+    "tile": 16,
+    "threads": 1,
+    "n": 1,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000007770"
+  },
+  {
+    "tile": 16,
+    "threads": 1,
+    "n": 1,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000006328"
+  },
+  {
+    "tile": 16,
+    "threads": 1,
+    "n": 1,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000012582"
+  },
+  {
+    "tile": 16,
+    "threads": 1,
+    "n": 2,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=3 time=0.000007803"
+  },
+  {
+    "tile": 16,
+    "threads": 1,
+    "n": 2,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000005753"
+  },
+  {
+    "tile": 16,
+    "threads": 1,
+    "n": 2,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000008356"
+  },
+  {
+    "tile": 16,
+    "threads": 1,
+    "n": 2,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000009475"
+  },
+  {
+    "tile": 16,
+    "threads": 1,
+    "n": 2,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000009778"
+  },
+  {
+    "tile": 16,
+    "threads": 1,
+    "n": 2,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000005786"
+  },
+  {
+    "tile": 16,
+    "threads": 1,
+    "n": 2,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000005911"
+  },
+  {
+    "tile": 16,
+    "threads": 1,
+    "n": 2,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000005888"
+  },
+  {
+    "tile": 16,
+    "threads": 1,
+    "n": 3,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=3 time=0.000007997"
+  },
+  {
+    "tile": 16,
+    "threads": 1,
+    "n": 3,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000005525"
+  },
+  {
+    "tile": 16,
+    "threads": 1,
+    "n": 3,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000008385"
+  },
+  {
+    "tile": 16,
+    "threads": 1,
+    "n": 3,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000007807"
+  },
+  {
+    "tile": 16,
+    "threads": 1,
+    "n": 3,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000005777"
+  },
+  {
+    "tile": 16,
+    "threads": 1,
+    "n": 3,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000011202"
+  },
+  {
+    "tile": 16,
+    "threads": 1,
+    "n": 3,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=18 time=0.000007992"
+  },
+  {
+    "tile": 16,
+    "threads": 1,
+    "n": 3,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=21 time=0.000005813"
+  },
+  {
+    "tile": 16,
+    "threads": 1,
+    "n": 4,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=3 time=0.000007500"
+  },
+  {
+    "tile": 16,
+    "threads": 1,
+    "n": 4,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000008260"
+  },
+  {
+    "tile": 16,
+    "threads": 1,
+    "n": 4,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000010142"
+  },
+  {
+    "tile": 16,
+    "threads": 1,
+    "n": 4,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000006138"
+  },
+  {
+    "tile": 16,
+    "threads": 1,
+    "n": 4,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000006235"
+  },
+  {
+    "tile": 16,
+    "threads": 1,
+    "n": 4,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=18 time=0.000009784"
+  },
+  {
+    "tile": 16,
+    "threads": 1,
+    "n": 4,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=24 time=0.000006012"
+  },
+  {
+    "tile": 16,
+    "threads": 1,
+    "n": 4,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=27 time=0.000008618"
+  },
+  {
+    "tile": 16,
+    "threads": 1,
+    "n": 5,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=3 time=0.000010699"
+  },
+  {
+    "tile": 16,
+    "threads": 1,
+    "n": 5,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000005451"
+  },
+  {
+    "tile": 16,
+    "threads": 1,
+    "n": 5,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000008284"
+  },
+  {
+    "tile": 16,
+    "threads": 1,
+    "n": 5,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000008042"
+  },
+  {
+    "tile": 16,
+    "threads": 1,
+    "n": 5,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=18 time=0.000011160"
+  },
+  {
+    "tile": 16,
+    "threads": 1,
+    "n": 5,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=21 time=0.000011187"
+  },
+  {
+    "tile": 16,
+    "threads": 1,
+    "n": 5,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=27 time=0.000006067"
+  },
+  {
+    "tile": 16,
+    "threads": 1,
+    "n": 5,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=30 time=0.000009405"
+  },
+  {
+    "tile": 16,
+    "threads": 1,
+    "n": 6,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=6 time=0.000005756"
+  },
+  {
+    "tile": 16,
+    "threads": 1,
+    "n": 6,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000005569"
+  },
+  {
+    "tile": 16,
+    "threads": 1,
+    "n": 6,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000010623"
+  },
+  {
+    "tile": 16,
+    "threads": 1,
+    "n": 6,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000008756"
+  },
+  {
+    "tile": 16,
+    "threads": 1,
+    "n": 6,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=21 time=0.000007863"
+  },
+  {
+    "tile": 16,
+    "threads": 1,
+    "n": 6,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=24 time=0.000010447"
+  },
+  {
+    "tile": 16,
+    "threads": 1,
+    "n": 6,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=30 time=0.000006089"
+  },
+  {
+    "tile": 16,
+    "threads": 1,
+    "n": 6,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=36 time=0.000008677"
+  },
+  {
+    "tile": 16,
+    "threads": 1,
+    "n": 7,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=6 time=0.000005859"
+  },
+  {
+    "tile": 16,
+    "threads": 1,
+    "n": 7,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000005647"
+  },
+  {
+    "tile": 16,
+    "threads": 1,
+    "n": 7,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000008362"
+  },
+  {
+    "tile": 16,
+    "threads": 1,
+    "n": 7,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000005671"
+  },
+  {
+    "tile": 16,
+    "threads": 1,
+    "n": 7,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=24 time=0.000005694"
+  },
+  {
+    "tile": 16,
+    "threads": 1,
+    "n": 7,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=27 time=0.000008256"
+  },
+  {
+    "tile": 16,
+    "threads": 1,
+    "n": 7,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=36 time=0.000006272"
+  },
+  {
+    "tile": 16,
+    "threads": 1,
+    "n": 7,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=42 time=0.000009578"
+  },
+  {
+    "tile": 16,
+    "threads": 1,
+    "n": 8,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=6 time=0.000008758"
+  },
+  {
+    "tile": 16,
+    "threads": 1,
+    "n": 8,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000007711"
+  },
+  {
+    "tile": 16,
+    "threads": 1,
+    "n": 8,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000005887"
+  },
+  {
+    "tile": 16,
+    "threads": 1,
+    "n": 8,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=21 time=0.000006844"
+  },
+  {
+    "tile": 16,
+    "threads": 1,
+    "n": 8,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=30 time=0.000007858"
+  },
+  {
+    "tile": 16,
+    "threads": 1,
+    "n": 8,
+    "m": 6,
+    "output": "best=6 i=8 j=6 checksum=39 time=0.000006633"
+  },
+  {
+    "tile": 16,
+    "threads": 1,
+    "n": 8,
+    "m": 7,
+    "output": "best=6 i=8 j=6 checksum=48 time=0.000008277"
+  },
+  {
+    "tile": 16,
+    "threads": 1,
+    "n": 8,
+    "m": 8,
+    "output": "best=6 i=8 j=6 checksum=54 time=0.000008854"
+  },
+  {
+    "tile": 16,
+    "threads": 1,
+    "n": 63,
+    "m": 65,
+    "output": "best=21 i=8 j=35 checksum=8088 time=0.000030030"
+  },
+  {
+    "tile": 16,
+    "threads": 1,
+    "n": 65,
+    "m": 63,
+    "output": "best=21 i=8 j=35 checksum=7953 time=0.000029793"
+  },
+  {
+    "tile": 16,
+    "threads": 1,
+    "n": 129,
+    "m": 131,
+    "output": "best=24 i=102 j=51 checksum=35490 time=0.000092900"
+  },
+  {
+    "tile": 16,
+    "threads": 1,
+    "n": 131,
+    "m": 129,
+    "output": "best=24 i=102 j=51 checksum=35742 time=0.000129358"
+  },
+  {
+    "tile": 16,
+    "threads": 1,
+    "n": 1,
+    "m": 257,
+    "output": "best=3 i=1 j=2 checksum=189 time=0.000017790"
+  },
+  {
+    "tile": 16,
+    "threads": 1,
+    "n": 257,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=204 time=0.000016712"
+  },
+  {
+    "tile": 16,
+    "threads": 2,
+    "n": 1,
+    "m": 1,
+    "output": "best=0 i=1 j=1 checksum=0 time=0.005862518"
+  },
+  {
+    "tile": 16,
+    "threads": 2,
+    "n": 1,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=3 time=0.007929312"
+  },
+  {
+    "tile": 16,
+    "threads": 2,
+    "n": 1,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=3 time=0.006922205"
+  },
+  {
+    "tile": 16,
+    "threads": 2,
+    "n": 1,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.009901346"
+  },
+  {
+    "tile": 16,
+    "threads": 2,
+    "n": 1,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.006901176"
+  },
+  {
+    "tile": 16,
+    "threads": 2,
+    "n": 1,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.007917156"
+  },
+  {
+    "tile": 16,
+    "threads": 2,
+    "n": 1,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.007945719"
+  },
+  {
+    "tile": 16,
+    "threads": 2,
+    "n": 1,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.005900301"
+  },
+  {
+    "tile": 16,
+    "threads": 2,
+    "n": 2,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=3 time=0.005852544"
+  },
+  {
+    "tile": 16,
+    "threads": 2,
+    "n": 2,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.006952932"
+  },
+  {
+    "tile": 16,
+    "threads": 2,
+    "n": 2,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.003751939"
+  },
+  {
+    "tile": 16,
+    "threads": 2,
+    "n": 2,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.007880161"
+  },
+  {
+    "tile": 16,
+    "threads": 2,
+    "n": 2,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.006637978"
+  },
+  {
+    "tile": 16,
+    "threads": 2,
+    "n": 2,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.007775293"
+  },
+  {
+    "tile": 16,
+    "threads": 2,
+    "n": 2,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.006659075"
+  },
+  {
+    "tile": 16,
+    "threads": 2,
+    "n": 2,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.007432345"
+  },
+  {
+    "tile": 16,
+    "threads": 2,
+    "n": 3,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=3 time=0.007914757"
+  },
+  {
+    "tile": 16,
+    "threads": 2,
+    "n": 3,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.007795919"
+  },
+  {
+    "tile": 16,
+    "threads": 2,
+    "n": 3,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.007793582"
+  },
+  {
+    "tile": 16,
+    "threads": 2,
+    "n": 3,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.007914295"
+  },
+  {
+    "tile": 16,
+    "threads": 2,
+    "n": 3,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.004139086"
+  },
+  {
+    "tile": 16,
+    "threads": 2,
+    "n": 3,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.004506370"
+  },
+  {
+    "tile": 16,
+    "threads": 2,
+    "n": 3,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=18 time=0.005975499"
+  },
+  {
+    "tile": 16,
+    "threads": 2,
+    "n": 3,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=21 time=0.005993965"
+  },
+  {
+    "tile": 16,
+    "threads": 2,
+    "n": 4,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=3 time=0.007925497"
+  },
+  {
+    "tile": 16,
+    "threads": 2,
+    "n": 4,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.007919877"
+  },
+  {
+    "tile": 16,
+    "threads": 2,
+    "n": 4,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.007931884"
+  },
+  {
+    "tile": 16,
+    "threads": 2,
+    "n": 4,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.006950952"
+  },
+  {
+    "tile": 16,
+    "threads": 2,
+    "n": 4,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.006913544"
+  },
+  {
+    "tile": 16,
+    "threads": 2,
+    "n": 4,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=18 time=0.006922317"
+  },
+  {
+    "tile": 16,
+    "threads": 2,
+    "n": 4,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=24 time=0.007787245"
+  },
+  {
+    "tile": 16,
+    "threads": 2,
+    "n": 4,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=27 time=0.007938826"
+  },
+  {
+    "tile": 16,
+    "threads": 2,
+    "n": 5,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=3 time=0.007810773"
+  },
+  {
+    "tile": 16,
+    "threads": 2,
+    "n": 5,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.007933869"
+  },
+  {
+    "tile": 16,
+    "threads": 2,
+    "n": 5,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.007810532"
+  },
+  {
+    "tile": 16,
+    "threads": 2,
+    "n": 5,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.007810144"
+  },
+  {
+    "tile": 16,
+    "threads": 2,
+    "n": 5,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=18 time=0.007628451"
+  },
+  {
+    "tile": 16,
+    "threads": 2,
+    "n": 5,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=21 time=0.007923461"
+  },
+  {
+    "tile": 16,
+    "threads": 2,
+    "n": 5,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=27 time=0.007741382"
+  },
+  {
+    "tile": 16,
+    "threads": 2,
+    "n": 5,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=30 time=0.006924629"
+  },
+  {
+    "tile": 16,
+    "threads": 2,
+    "n": 6,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=6 time=0.006866186"
+  },
+  {
+    "tile": 16,
+    "threads": 2,
+    "n": 6,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.007926903"
+  },
+  {
+    "tile": 16,
+    "threads": 2,
+    "n": 6,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.006939165"
+  },
+  {
+    "tile": 16,
+    "threads": 2,
+    "n": 6,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.006937682"
+  },
+  {
+    "tile": 16,
+    "threads": 2,
+    "n": 6,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=21 time=0.007913852"
+  },
+  {
+    "tile": 16,
+    "threads": 2,
+    "n": 6,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=24 time=0.006955733"
+  },
+  {
+    "tile": 16,
+    "threads": 2,
+    "n": 6,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=30 time=0.007925772"
+  },
+  {
+    "tile": 16,
+    "threads": 2,
+    "n": 6,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=36 time=0.006915938"
+  },
+  {
+    "tile": 16,
+    "threads": 2,
+    "n": 7,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=6 time=0.007925307"
+  },
+  {
+    "tile": 16,
+    "threads": 2,
+    "n": 7,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.007904979"
+  },
+  {
+    "tile": 16,
+    "threads": 2,
+    "n": 7,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.007941090"
+  },
+  {
+    "tile": 16,
+    "threads": 2,
+    "n": 7,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.007903723"
+  },
+  {
+    "tile": 16,
+    "threads": 2,
+    "n": 7,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=24 time=0.007926967"
+  },
+  {
+    "tile": 16,
+    "threads": 2,
+    "n": 7,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=27 time=0.007709988"
+  },
+  {
+    "tile": 16,
+    "threads": 2,
+    "n": 7,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=36 time=0.006933914"
+  },
+  {
+    "tile": 16,
+    "threads": 2,
+    "n": 7,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=42 time=0.006943848"
+  },
+  {
+    "tile": 16,
+    "threads": 2,
+    "n": 8,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=6 time=0.007715160"
+  },
+  {
+    "tile": 16,
+    "threads": 2,
+    "n": 8,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.006947660"
+  },
+  {
+    "tile": 16,
+    "threads": 2,
+    "n": 8,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.006035708"
+  },
+  {
+    "tile": 16,
+    "threads": 2,
+    "n": 8,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=21 time=0.010186730"
+  },
+  {
+    "tile": 16,
+    "threads": 2,
+    "n": 8,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=30 time=0.006017257"
+  },
+  {
+    "tile": 16,
+    "threads": 2,
+    "n": 8,
+    "m": 6,
+    "output": "best=6 i=8 j=6 checksum=39 time=0.005890827"
+  },
+  {
+    "tile": 16,
+    "threads": 2,
+    "n": 8,
+    "m": 7,
+    "output": "best=6 i=8 j=6 checksum=48 time=0.006988255"
+  },
+  {
+    "tile": 16,
+    "threads": 2,
+    "n": 8,
+    "m": 8,
+    "output": "best=6 i=8 j=6 checksum=54 time=0.000609211"
+  },
+  {
+    "tile": 16,
+    "threads": 2,
+    "n": 63,
+    "m": 65,
+    "output": "best=21 i=8 j=35 checksum=8088 time=0.000112232"
+  },
+  {
+    "tile": 16,
+    "threads": 2,
+    "n": 65,
+    "m": 63,
+    "output": "best=21 i=8 j=35 checksum=7953 time=0.017112720"
+  },
+  {
+    "tile": 16,
+    "threads": 2,
+    "n": 129,
+    "m": 131,
+    "output": "best=24 i=102 j=51 checksum=35490 time=0.020969973"
+  },
+  {
+    "tile": 16,
+    "threads": 2,
+    "n": 131,
+    "m": 129,
+    "output": "best=24 i=102 j=51 checksum=35742 time=0.002010928"
+  },
+  {
+    "tile": 16,
+    "threads": 2,
+    "n": 1,
+    "m": 257,
+    "output": "best=3 i=1 j=2 checksum=189 time=0.000088945"
+  },
+  {
+    "tile": 16,
+    "threads": 2,
+    "n": 257,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=204 time=0.000089756"
+  },
+  {
+    "tile": 64,
+    "threads": 1,
+    "n": 1,
+    "m": 1,
+    "output": "best=0 i=1 j=1 checksum=0 time=0.000008121"
+  },
+  {
+    "tile": 64,
+    "threads": 1,
+    "n": 1,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=3 time=0.000005487"
+  },
+  {
+    "tile": 64,
+    "threads": 1,
+    "n": 1,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=3 time=0.000006349"
+  },
+  {
+    "tile": 64,
+    "threads": 1,
+    "n": 1,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000008693"
+  },
+  {
+    "tile": 64,
+    "threads": 1,
+    "n": 1,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000010562"
+  },
+  {
+    "tile": 64,
+    "threads": 1,
+    "n": 1,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000007801"
+  },
+  {
+    "tile": 64,
+    "threads": 1,
+    "n": 1,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000008451"
+  },
+  {
+    "tile": 64,
+    "threads": 1,
+    "n": 1,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000006133"
+  },
+  {
+    "tile": 64,
+    "threads": 1,
+    "n": 2,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=3 time=0.000009094"
+  },
+  {
+    "tile": 64,
+    "threads": 1,
+    "n": 2,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000008421"
+  },
+  {
+    "tile": 64,
+    "threads": 1,
+    "n": 2,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000067731"
+  },
+  {
+    "tile": 64,
+    "threads": 1,
+    "n": 2,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000005996"
+  },
+  {
+    "tile": 64,
+    "threads": 1,
+    "n": 2,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000008867"
+  },
+  {
+    "tile": 64,
+    "threads": 1,
+    "n": 2,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000006698"
+  },
+  {
+    "tile": 64,
+    "threads": 1,
+    "n": 2,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000008298"
+  },
+  {
+    "tile": 64,
+    "threads": 1,
+    "n": 2,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000005932"
+  },
+  {
+    "tile": 64,
+    "threads": 1,
+    "n": 3,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=3 time=0.000007563"
+  },
+  {
+    "tile": 64,
+    "threads": 1,
+    "n": 3,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000005638"
+  },
+  {
+    "tile": 64,
+    "threads": 1,
+    "n": 3,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000008025"
+  },
+  {
+    "tile": 64,
+    "threads": 1,
+    "n": 3,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000008662"
+  },
+  {
+    "tile": 64,
+    "threads": 1,
+    "n": 3,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000015408"
+  },
+  {
+    "tile": 64,
+    "threads": 1,
+    "n": 3,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000007940"
+  },
+  {
+    "tile": 64,
+    "threads": 1,
+    "n": 3,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=18 time=0.000009515"
+  },
+  {
+    "tile": 64,
+    "threads": 1,
+    "n": 3,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=21 time=0.000006320"
+  },
+  {
+    "tile": 64,
+    "threads": 1,
+    "n": 4,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=3 time=0.000008031"
+  },
+  {
+    "tile": 64,
+    "threads": 1,
+    "n": 4,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000005747"
+  },
+  {
+    "tile": 64,
+    "threads": 1,
+    "n": 4,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000006324"
+  },
+  {
+    "tile": 64,
+    "threads": 1,
+    "n": 4,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000008725"
+  },
+  {
+    "tile": 64,
+    "threads": 1,
+    "n": 4,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000006227"
+  },
+  {
+    "tile": 64,
+    "threads": 1,
+    "n": 4,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=18 time=0.000008161"
+  },
+  {
+    "tile": 64,
+    "threads": 1,
+    "n": 4,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=24 time=0.000006309"
+  },
+  {
+    "tile": 64,
+    "threads": 1,
+    "n": 4,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=27 time=0.000008826"
+  },
+  {
+    "tile": 64,
+    "threads": 1,
+    "n": 5,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=3 time=0.000011637"
+  },
+  {
+    "tile": 64,
+    "threads": 1,
+    "n": 5,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000005956"
+  },
+  {
+    "tile": 64,
+    "threads": 1,
+    "n": 5,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000006251"
+  },
+  {
+    "tile": 64,
+    "threads": 1,
+    "n": 5,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000009105"
+  },
+  {
+    "tile": 64,
+    "threads": 1,
+    "n": 5,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=18 time=0.000006163"
+  },
+  {
+    "tile": 64,
+    "threads": 1,
+    "n": 5,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=21 time=0.000011063"
+  },
+  {
+    "tile": 64,
+    "threads": 1,
+    "n": 5,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=27 time=0.000006405"
+  },
+  {
+    "tile": 64,
+    "threads": 1,
+    "n": 5,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=30 time=0.000005963"
+  },
+  {
+    "tile": 64,
+    "threads": 1,
+    "n": 6,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=6 time=0.000005547"
+  },
+  {
+    "tile": 64,
+    "threads": 1,
+    "n": 6,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000005956"
+  },
+  {
+    "tile": 64,
+    "threads": 1,
+    "n": 6,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000005599"
+  },
+  {
+    "tile": 64,
+    "threads": 1,
+    "n": 6,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000005667"
+  },
+  {
+    "tile": 64,
+    "threads": 1,
+    "n": 6,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=21 time=0.000006104"
+  },
+  {
+    "tile": 64,
+    "threads": 1,
+    "n": 6,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=24 time=0.000008793"
+  },
+  {
+    "tile": 64,
+    "threads": 1,
+    "n": 6,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=30 time=0.000007485"
+  },
+  {
+    "tile": 64,
+    "threads": 1,
+    "n": 6,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=36 time=0.000011446"
+  },
+  {
+    "tile": 64,
+    "threads": 1,
+    "n": 7,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=6 time=0.000007391"
+  },
+  {
+    "tile": 64,
+    "threads": 1,
+    "n": 7,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000007520"
+  },
+  {
+    "tile": 64,
+    "threads": 1,
+    "n": 7,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000008199"
+  },
+  {
+    "tile": 64,
+    "threads": 1,
+    "n": 7,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000006434"
+  },
+  {
+    "tile": 64,
+    "threads": 1,
+    "n": 7,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=24 time=0.000007627"
+  },
+  {
+    "tile": 64,
+    "threads": 1,
+    "n": 7,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=27 time=0.000008436"
+  },
+  {
+    "tile": 64,
+    "threads": 1,
+    "n": 7,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=36 time=0.000006410"
+  },
+  {
+    "tile": 64,
+    "threads": 1,
+    "n": 7,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=42 time=0.000007106"
+  },
+  {
+    "tile": 64,
+    "threads": 1,
+    "n": 8,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=6 time=0.000007510"
+  },
+  {
+    "tile": 64,
+    "threads": 1,
+    "n": 8,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000008576"
+  },
+  {
+    "tile": 64,
+    "threads": 1,
+    "n": 8,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000019183"
+  },
+  {
+    "tile": 64,
+    "threads": 1,
+    "n": 8,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=21 time=0.000005856"
+  },
+  {
+    "tile": 64,
+    "threads": 1,
+    "n": 8,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=30 time=0.000009344"
+  },
+  {
+    "tile": 64,
+    "threads": 1,
+    "n": 8,
+    "m": 6,
+    "output": "best=6 i=8 j=6 checksum=39 time=0.000010472"
+  },
+  {
+    "tile": 64,
+    "threads": 1,
+    "n": 8,
+    "m": 7,
+    "output": "best=6 i=8 j=6 checksum=48 time=0.000008548"
+  },
+  {
+    "tile": 64,
+    "threads": 1,
+    "n": 8,
+    "m": 8,
+    "output": "best=6 i=8 j=6 checksum=54 time=0.000006378"
+  },
+  {
+    "tile": 64,
+    "threads": 1,
+    "n": 63,
+    "m": 65,
+    "output": "best=21 i=8 j=35 checksum=8088 time=0.000025493"
+  },
+  {
+    "tile": 64,
+    "threads": 1,
+    "n": 65,
+    "m": 63,
+    "output": "best=21 i=8 j=35 checksum=7953 time=0.000028113"
+  },
+  {
+    "tile": 64,
+    "threads": 1,
+    "n": 129,
+    "m": 131,
+    "output": "best=24 i=102 j=51 checksum=35490 time=0.000086531"
+  },
+  {
+    "tile": 64,
+    "threads": 1,
+    "n": 131,
+    "m": 129,
+    "output": "best=24 i=102 j=51 checksum=35742 time=0.000079883"
+  },
+  {
+    "tile": 64,
+    "threads": 1,
+    "n": 1,
+    "m": 257,
+    "output": "best=3 i=1 j=2 checksum=189 time=0.000011132"
+  },
+  {
+    "tile": 64,
+    "threads": 1,
+    "n": 257,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=204 time=0.000017462"
+  },
+  {
+    "tile": 64,
+    "threads": 2,
+    "n": 1,
+    "m": 1,
+    "output": "best=0 i=1 j=1 checksum=0 time=0.000087129"
+  },
+  {
+    "tile": 64,
+    "threads": 2,
+    "n": 1,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=3 time=0.000089823"
+  },
+  {
+    "tile": 64,
+    "threads": 2,
+    "n": 1,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=3 time=0.006986816"
+  },
+  {
+    "tile": 64,
+    "threads": 2,
+    "n": 1,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.006740327"
+  },
+  {
+    "tile": 64,
+    "threads": 2,
+    "n": 1,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.007614464"
+  },
+  {
+    "tile": 64,
+    "threads": 2,
+    "n": 1,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.006672393"
+  },
+  {
+    "tile": 64,
+    "threads": 2,
+    "n": 1,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.007921863"
+  },
+  {
+    "tile": 64,
+    "threads": 2,
+    "n": 1,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.007970768"
+  },
+  {
+    "tile": 64,
+    "threads": 2,
+    "n": 2,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=3 time=0.008022435"
+  },
+  {
+    "tile": 64,
+    "threads": 2,
+    "n": 2,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.006797743"
+  },
+  {
+    "tile": 64,
+    "threads": 2,
+    "n": 2,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.007848363"
+  },
+  {
+    "tile": 64,
+    "threads": 2,
+    "n": 2,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.005189499"
+  },
+  {
+    "tile": 64,
+    "threads": 2,
+    "n": 2,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.006498894"
+  },
+  {
+    "tile": 64,
+    "threads": 2,
+    "n": 2,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.006930259"
+  },
+  {
+    "tile": 64,
+    "threads": 2,
+    "n": 2,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.001832328"
+  },
+  {
+    "tile": 64,
+    "threads": 2,
+    "n": 2,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000095029"
+  },
+  {
+    "tile": 64,
+    "threads": 2,
+    "n": 3,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=3 time=0.001089754"
+  },
+  {
+    "tile": 64,
+    "threads": 2,
+    "n": 3,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.005961219"
+  },
+  {
+    "tile": 64,
+    "threads": 2,
+    "n": 3,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.005872838"
+  },
+  {
+    "tile": 64,
+    "threads": 2,
+    "n": 3,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.003393454"
+  },
+  {
+    "tile": 64,
+    "threads": 2,
+    "n": 3,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.005165735"
+  },
+  {
+    "tile": 64,
+    "threads": 2,
+    "n": 3,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.005995110"
+  },
+  {
+    "tile": 64,
+    "threads": 2,
+    "n": 3,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=18 time=0.007837910"
+  },
+  {
+    "tile": 64,
+    "threads": 2,
+    "n": 3,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=21 time=0.005861455"
+  },
+  {
+    "tile": 64,
+    "threads": 2,
+    "n": 4,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=3 time=0.008961359"
+  },
+  {
+    "tile": 64,
+    "threads": 2,
+    "n": 4,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000102693"
+  },
+  {
+    "tile": 64,
+    "threads": 2,
+    "n": 4,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000108964"
+  },
+  {
+    "tile": 64,
+    "threads": 2,
+    "n": 4,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000998893"
+  },
+  {
+    "tile": 64,
+    "threads": 2,
+    "n": 4,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.006021143"
+  },
+  {
+    "tile": 64,
+    "threads": 2,
+    "n": 4,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=18 time=0.005918584"
+  },
+  {
+    "tile": 64,
+    "threads": 2,
+    "n": 4,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=24 time=0.004985498"
+  },
+  {
+    "tile": 64,
+    "threads": 2,
+    "n": 4,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=27 time=0.009813169"
+  },
+  {
+    "tile": 64,
+    "threads": 2,
+    "n": 5,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=3 time=0.000074400"
+  },
+  {
+    "tile": 64,
+    "threads": 2,
+    "n": 5,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000155576"
+  },
+  {
+    "tile": 64,
+    "threads": 2,
+    "n": 5,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.002703843"
+  },
+  {
+    "tile": 64,
+    "threads": 2,
+    "n": 5,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000329048"
+  },
+  {
+    "tile": 64,
+    "threads": 2,
+    "n": 5,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=18 time=0.006115275"
+  },
+  {
+    "tile": 64,
+    "threads": 2,
+    "n": 5,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=21 time=0.006022148"
+  },
+  {
+    "tile": 64,
+    "threads": 2,
+    "n": 5,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=27 time=0.006022200"
+  },
+  {
+    "tile": 64,
+    "threads": 2,
+    "n": 5,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=30 time=0.005796044"
+  },
+  {
+    "tile": 64,
+    "threads": 2,
+    "n": 6,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=6 time=0.004889037"
+  },
+  {
+    "tile": 64,
+    "threads": 2,
+    "n": 6,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.005750477"
+  },
+  {
+    "tile": 64,
+    "threads": 2,
+    "n": 6,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.005883873"
+  },
+  {
+    "tile": 64,
+    "threads": 2,
+    "n": 6,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.006061306"
+  },
+  {
+    "tile": 64,
+    "threads": 2,
+    "n": 6,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=21 time=0.005948979"
+  },
+  {
+    "tile": 64,
+    "threads": 2,
+    "n": 6,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=24 time=0.007688493"
+  },
+  {
+    "tile": 64,
+    "threads": 2,
+    "n": 6,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=30 time=0.005982948"
+  },
+  {
+    "tile": 64,
+    "threads": 2,
+    "n": 6,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=36 time=0.005883177"
+  },
+  {
+    "tile": 64,
+    "threads": 2,
+    "n": 7,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=6 time=0.005912029"
+  },
+  {
+    "tile": 64,
+    "threads": 2,
+    "n": 7,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.005941941"
+  },
+  {
+    "tile": 64,
+    "threads": 2,
+    "n": 7,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.004749661"
+  },
+  {
+    "tile": 64,
+    "threads": 2,
+    "n": 7,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.005933675"
+  },
+  {
+    "tile": 64,
+    "threads": 2,
+    "n": 7,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=24 time=0.004998853"
+  },
+  {
+    "tile": 64,
+    "threads": 2,
+    "n": 7,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=27 time=0.000089573"
+  },
+  {
+    "tile": 64,
+    "threads": 2,
+    "n": 7,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=36 time=0.000088539"
+  },
+  {
+    "tile": 64,
+    "threads": 2,
+    "n": 7,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=42 time=0.000090183"
+  },
+  {
+    "tile": 64,
+    "threads": 2,
+    "n": 8,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=6 time=0.000095902"
+  },
+  {
+    "tile": 64,
+    "threads": 2,
+    "n": 8,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000089548"
+  },
+  {
+    "tile": 64,
+    "threads": 2,
+    "n": 8,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000087285"
+  },
+  {
+    "tile": 64,
+    "threads": 2,
+    "n": 8,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=21 time=0.000090862"
+  },
+  {
+    "tile": 64,
+    "threads": 2,
+    "n": 8,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=30 time=0.000099596"
+  },
+  {
+    "tile": 64,
+    "threads": 2,
+    "n": 8,
+    "m": 6,
+    "output": "best=6 i=8 j=6 checksum=39 time=0.000096404"
+  },
+  {
+    "tile": 64,
+    "threads": 2,
+    "n": 8,
+    "m": 7,
+    "output": "best=6 i=8 j=6 checksum=48 time=0.000084073"
+  },
+  {
+    "tile": 64,
+    "threads": 2,
+    "n": 8,
+    "m": 8,
+    "output": "best=6 i=8 j=6 checksum=54 time=0.000117811"
+  },
+  {
+    "tile": 64,
+    "threads": 2,
+    "n": 63,
+    "m": 65,
+    "output": "best=21 i=8 j=35 checksum=8088 time=0.000104842"
+  },
+  {
+    "tile": 64,
+    "threads": 2,
+    "n": 65,
+    "m": 63,
+    "output": "best=21 i=8 j=35 checksum=7953 time=0.000089946"
+  },
+  {
+    "tile": 64,
+    "threads": 2,
+    "n": 129,
+    "m": 131,
+    "output": "best=24 i=102 j=51 checksum=35490 time=0.000127517"
+  },
+  {
+    "tile": 64,
+    "threads": 2,
+    "n": 131,
+    "m": 129,
+    "output": "best=24 i=102 j=51 checksum=35742 time=0.000131694"
+  },
+  {
+    "tile": 64,
+    "threads": 2,
+    "n": 1,
+    "m": 257,
+    "output": "best=3 i=1 j=2 checksum=189 time=0.000092787"
+  },
+  {
+    "tile": 64,
+    "threads": 2,
+    "n": 257,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=204 time=0.000131589"
+  },
+  {
+    "tile": 128,
+    "threads": 1,
+    "n": 1,
+    "m": 1,
+    "output": "best=0 i=1 j=1 checksum=0 time=0.000005762"
+  },
+  {
+    "tile": 128,
+    "threads": 1,
+    "n": 1,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=3 time=0.000004272"
+  },
+  {
+    "tile": 128,
+    "threads": 1,
+    "n": 1,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=3 time=0.000005111"
+  },
+  {
+    "tile": 128,
+    "threads": 1,
+    "n": 1,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000004375"
+  },
+  {
+    "tile": 128,
+    "threads": 1,
+    "n": 1,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000005906"
+  },
+  {
+    "tile": 128,
+    "threads": 1,
+    "n": 1,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000006527"
+  },
+  {
+    "tile": 128,
+    "threads": 1,
+    "n": 1,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000004493"
+  },
+  {
+    "tile": 128,
+    "threads": 1,
+    "n": 1,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000006102"
+  },
+  {
+    "tile": 128,
+    "threads": 1,
+    "n": 2,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=3 time=0.000004483"
+  },
+  {
+    "tile": 128,
+    "threads": 1,
+    "n": 2,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000007916"
+  },
+  {
+    "tile": 128,
+    "threads": 1,
+    "n": 2,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000004614"
+  },
+  {
+    "tile": 128,
+    "threads": 1,
+    "n": 2,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000007610"
+  },
+  {
+    "tile": 128,
+    "threads": 1,
+    "n": 2,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000004465"
+  },
+  {
+    "tile": 128,
+    "threads": 1,
+    "n": 2,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000005964"
+  },
+  {
+    "tile": 128,
+    "threads": 1,
+    "n": 2,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000006464"
+  },
+  {
+    "tile": 128,
+    "threads": 1,
+    "n": 2,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000006039"
+  },
+  {
+    "tile": 128,
+    "threads": 1,
+    "n": 3,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=3 time=0.000006456"
+  },
+  {
+    "tile": 128,
+    "threads": 1,
+    "n": 3,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000008036"
+  },
+  {
+    "tile": 128,
+    "threads": 1,
+    "n": 3,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000004223"
+  },
+  {
+    "tile": 128,
+    "threads": 1,
+    "n": 3,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000006675"
+  },
+  {
+    "tile": 128,
+    "threads": 1,
+    "n": 3,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000005818"
+  },
+  {
+    "tile": 128,
+    "threads": 1,
+    "n": 3,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000006023"
+  },
+  {
+    "tile": 128,
+    "threads": 1,
+    "n": 3,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=18 time=0.000008530"
+  },
+  {
+    "tile": 128,
+    "threads": 1,
+    "n": 3,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=21 time=0.000006170"
+  },
+  {
+    "tile": 128,
+    "threads": 1,
+    "n": 4,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=3 time=0.000006182"
+  },
+  {
+    "tile": 128,
+    "threads": 1,
+    "n": 4,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000008104"
+  },
+  {
+    "tile": 128,
+    "threads": 1,
+    "n": 4,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000039556"
+  },
+  {
+    "tile": 128,
+    "threads": 1,
+    "n": 4,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000007777"
+  },
+  {
+    "tile": 128,
+    "threads": 1,
+    "n": 4,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000008550"
+  },
+  {
+    "tile": 128,
+    "threads": 1,
+    "n": 4,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=18 time=0.000004565"
+  },
+  {
+    "tile": 128,
+    "threads": 1,
+    "n": 4,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=24 time=0.000008886"
+  },
+  {
+    "tile": 128,
+    "threads": 1,
+    "n": 4,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=27 time=0.000006089"
+  },
+  {
+    "tile": 128,
+    "threads": 1,
+    "n": 5,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=3 time=0.000005748"
+  },
+  {
+    "tile": 128,
+    "threads": 1,
+    "n": 5,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000004332"
+  },
+  {
+    "tile": 128,
+    "threads": 1,
+    "n": 5,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000008204"
+  },
+  {
+    "tile": 128,
+    "threads": 1,
+    "n": 5,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000004656"
+  },
+  {
+    "tile": 128,
+    "threads": 1,
+    "n": 5,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=18 time=0.000006350"
+  },
+  {
+    "tile": 128,
+    "threads": 1,
+    "n": 5,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=21 time=0.000006283"
+  },
+  {
+    "tile": 128,
+    "threads": 1,
+    "n": 5,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=27 time=0.000008266"
+  },
+  {
+    "tile": 128,
+    "threads": 1,
+    "n": 5,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=30 time=0.000004550"
+  },
+  {
+    "tile": 128,
+    "threads": 1,
+    "n": 6,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=6 time=0.000004290"
+  },
+  {
+    "tile": 128,
+    "threads": 1,
+    "n": 6,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000004551"
+  },
+  {
+    "tile": 128,
+    "threads": 1,
+    "n": 6,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000006273"
+  },
+  {
+    "tile": 128,
+    "threads": 1,
+    "n": 6,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000004398"
+  },
+  {
+    "tile": 128,
+    "threads": 1,
+    "n": 6,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=21 time=0.000005879"
+  },
+  {
+    "tile": 128,
+    "threads": 1,
+    "n": 6,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=24 time=0.000006673"
+  },
+  {
+    "tile": 128,
+    "threads": 1,
+    "n": 6,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=30 time=0.000007711"
+  },
+  {
+    "tile": 128,
+    "threads": 1,
+    "n": 6,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=36 time=0.000008434"
+  },
+  {
+    "tile": 128,
+    "threads": 1,
+    "n": 7,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=6 time=0.000004171"
+  },
+  {
+    "tile": 128,
+    "threads": 1,
+    "n": 7,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000004352"
+  },
+  {
+    "tile": 128,
+    "threads": 1,
+    "n": 7,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000005019"
+  },
+  {
+    "tile": 128,
+    "threads": 1,
+    "n": 7,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000004476"
+  },
+  {
+    "tile": 128,
+    "threads": 1,
+    "n": 7,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=24 time=0.000024286"
+  },
+  {
+    "tile": 128,
+    "threads": 1,
+    "n": 7,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=27 time=0.000005099"
+  },
+  {
+    "tile": 128,
+    "threads": 1,
+    "n": 7,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=36 time=0.000006660"
+  },
+  {
+    "tile": 128,
+    "threads": 1,
+    "n": 7,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=42 time=0.000006593"
+  },
+  {
+    "tile": 128,
+    "threads": 1,
+    "n": 8,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=6 time=0.000004538"
+  },
+  {
+    "tile": 128,
+    "threads": 1,
+    "n": 8,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000004270"
+  },
+  {
+    "tile": 128,
+    "threads": 1,
+    "n": 8,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000007754"
+  },
+  {
+    "tile": 128,
+    "threads": 1,
+    "n": 8,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=21 time=0.000005115"
+  },
+  {
+    "tile": 128,
+    "threads": 1,
+    "n": 8,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=30 time=0.000004596"
+  },
+  {
+    "tile": 128,
+    "threads": 1,
+    "n": 8,
+    "m": 6,
+    "output": "best=6 i=8 j=6 checksum=39 time=0.000005093"
+  },
+  {
+    "tile": 128,
+    "threads": 1,
+    "n": 8,
+    "m": 7,
+    "output": "best=6 i=8 j=6 checksum=48 time=0.000004796"
+  },
+  {
+    "tile": 128,
+    "threads": 1,
+    "n": 8,
+    "m": 8,
+    "output": "best=6 i=8 j=6 checksum=54 time=0.000005179"
+  },
+  {
+    "tile": 128,
+    "threads": 1,
+    "n": 63,
+    "m": 65,
+    "output": "best=21 i=8 j=35 checksum=8088 time=0.000018745"
+  },
+  {
+    "tile": 128,
+    "threads": 1,
+    "n": 65,
+    "m": 63,
+    "output": "best=21 i=8 j=35 checksum=7953 time=0.000018735"
+  },
+  {
+    "tile": 128,
+    "threads": 1,
+    "n": 129,
+    "m": 131,
+    "output": "best=24 i=102 j=51 checksum=35490 time=0.000054344"
+  },
+  {
+    "tile": 128,
+    "threads": 1,
+    "n": 131,
+    "m": 129,
+    "output": "best=24 i=102 j=51 checksum=35742 time=0.000055085"
+  },
+  {
+    "tile": 128,
+    "threads": 1,
+    "n": 1,
+    "m": 257,
+    "output": "best=3 i=1 j=2 checksum=189 time=0.000012383"
+  },
+  {
+    "tile": 128,
+    "threads": 1,
+    "n": 257,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=204 time=0.000008656"
+  },
+  {
+    "tile": 128,
+    "threads": 2,
+    "n": 1,
+    "m": 1,
+    "output": "best=0 i=1 j=1 checksum=0 time=0.000119209"
+  },
+  {
+    "tile": 128,
+    "threads": 2,
+    "n": 1,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=3 time=0.000088095"
+  },
+  {
+    "tile": 128,
+    "threads": 2,
+    "n": 1,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=3 time=0.000083160"
+  },
+  {
+    "tile": 128,
+    "threads": 2,
+    "n": 1,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000135560"
+  },
+  {
+    "tile": 128,
+    "threads": 2,
+    "n": 1,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000089204"
+  },
+  {
+    "tile": 128,
+    "threads": 2,
+    "n": 1,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000089389"
+  },
+  {
+    "tile": 128,
+    "threads": 2,
+    "n": 1,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000086338"
+  },
+  {
+    "tile": 128,
+    "threads": 2,
+    "n": 1,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000092413"
+  },
+  {
+    "tile": 128,
+    "threads": 2,
+    "n": 2,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=3 time=0.000094143"
+  },
+  {
+    "tile": 128,
+    "threads": 2,
+    "n": 2,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000090991"
+  },
+  {
+    "tile": 128,
+    "threads": 2,
+    "n": 2,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000088081"
+  },
+  {
+    "tile": 128,
+    "threads": 2,
+    "n": 2,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000103033"
+  },
+  {
+    "tile": 128,
+    "threads": 2,
+    "n": 2,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000085907"
+  },
+  {
+    "tile": 128,
+    "threads": 2,
+    "n": 2,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000121736"
+  },
+  {
+    "tile": 128,
+    "threads": 2,
+    "n": 2,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000089770"
+  },
+  {
+    "tile": 128,
+    "threads": 2,
+    "n": 2,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000091839"
+  },
+  {
+    "tile": 128,
+    "threads": 2,
+    "n": 3,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=3 time=0.000095389"
+  },
+  {
+    "tile": 128,
+    "threads": 2,
+    "n": 3,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000099049"
+  },
+  {
+    "tile": 128,
+    "threads": 2,
+    "n": 3,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000116662"
+  },
+  {
+    "tile": 128,
+    "threads": 2,
+    "n": 3,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000086327"
+  },
+  {
+    "tile": 128,
+    "threads": 2,
+    "n": 3,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000089419"
+  },
+  {
+    "tile": 128,
+    "threads": 2,
+    "n": 3,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000088084"
+  },
+  {
+    "tile": 128,
+    "threads": 2,
+    "n": 3,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=18 time=0.000125730"
+  },
+  {
+    "tile": 128,
+    "threads": 2,
+    "n": 3,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=21 time=0.000089770"
+  },
+  {
+    "tile": 128,
+    "threads": 2,
+    "n": 4,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=3 time=0.000087404"
+  },
+  {
+    "tile": 128,
+    "threads": 2,
+    "n": 4,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000086070"
+  },
+  {
+    "tile": 128,
+    "threads": 2,
+    "n": 4,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000124109"
+  },
+  {
+    "tile": 128,
+    "threads": 2,
+    "n": 4,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000092917"
+  },
+  {
+    "tile": 128,
+    "threads": 2,
+    "n": 4,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000084210"
+  },
+  {
+    "tile": 128,
+    "threads": 2,
+    "n": 4,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=18 time=0.000089778"
+  },
+  {
+    "tile": 128,
+    "threads": 2,
+    "n": 4,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=24 time=0.000087483"
+  },
+  {
+    "tile": 128,
+    "threads": 2,
+    "n": 4,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=27 time=0.000091714"
+  },
+  {
+    "tile": 128,
+    "threads": 2,
+    "n": 5,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=3 time=0.000087049"
+  },
+  {
+    "tile": 128,
+    "threads": 2,
+    "n": 5,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000087070"
+  },
+  {
+    "tile": 128,
+    "threads": 2,
+    "n": 5,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000084998"
+  },
+  {
+    "tile": 128,
+    "threads": 2,
+    "n": 5,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000089947"
+  },
+  {
+    "tile": 128,
+    "threads": 2,
+    "n": 5,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=18 time=0.000089251"
+  },
+  {
+    "tile": 128,
+    "threads": 2,
+    "n": 5,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=21 time=0.000089886"
+  },
+  {
+    "tile": 128,
+    "threads": 2,
+    "n": 5,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=27 time=0.000090097"
+  },
+  {
+    "tile": 128,
+    "threads": 2,
+    "n": 5,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=30 time=0.000082787"
+  },
+  {
+    "tile": 128,
+    "threads": 2,
+    "n": 6,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=6 time=0.000089769"
+  },
+  {
+    "tile": 128,
+    "threads": 2,
+    "n": 6,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000094321"
+  },
+  {
+    "tile": 128,
+    "threads": 2,
+    "n": 6,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000088586"
+  },
+  {
+    "tile": 128,
+    "threads": 2,
+    "n": 6,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000101995"
+  },
+  {
+    "tile": 128,
+    "threads": 2,
+    "n": 6,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=21 time=0.000085983"
+  },
+  {
+    "tile": 128,
+    "threads": 2,
+    "n": 6,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=24 time=0.000104979"
+  },
+  {
+    "tile": 128,
+    "threads": 2,
+    "n": 6,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=30 time=0.000083105"
+  },
+  {
+    "tile": 128,
+    "threads": 2,
+    "n": 6,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=36 time=0.000084108"
+  },
+  {
+    "tile": 128,
+    "threads": 2,
+    "n": 7,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=6 time=0.000116979"
+  },
+  {
+    "tile": 128,
+    "threads": 2,
+    "n": 7,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000090860"
+  },
+  {
+    "tile": 128,
+    "threads": 2,
+    "n": 7,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000084353"
+  },
+  {
+    "tile": 128,
+    "threads": 2,
+    "n": 7,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000091177"
+  },
+  {
+    "tile": 128,
+    "threads": 2,
+    "n": 7,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=24 time=0.000095580"
+  },
+  {
+    "tile": 128,
+    "threads": 2,
+    "n": 7,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=27 time=0.000090859"
+  },
+  {
+    "tile": 128,
+    "threads": 2,
+    "n": 7,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=36 time=0.000091663"
+  },
+  {
+    "tile": 128,
+    "threads": 2,
+    "n": 7,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=42 time=0.000088492"
+  },
+  {
+    "tile": 128,
+    "threads": 2,
+    "n": 8,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=6 time=0.000089561"
+  },
+  {
+    "tile": 128,
+    "threads": 2,
+    "n": 8,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000082345"
+  },
+  {
+    "tile": 128,
+    "threads": 2,
+    "n": 8,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000084576"
+  },
+  {
+    "tile": 128,
+    "threads": 2,
+    "n": 8,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=21 time=0.000092103"
+  },
+  {
+    "tile": 128,
+    "threads": 2,
+    "n": 8,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=30 time=0.000088188"
+  },
+  {
+    "tile": 128,
+    "threads": 2,
+    "n": 8,
+    "m": 6,
+    "output": "best=6 i=8 j=6 checksum=39 time=0.000085604"
+  },
+  {
+    "tile": 128,
+    "threads": 2,
+    "n": 8,
+    "m": 7,
+    "output": "best=6 i=8 j=6 checksum=48 time=0.000088958"
+  },
+  {
+    "tile": 128,
+    "threads": 2,
+    "n": 8,
+    "m": 8,
+    "output": "best=6 i=8 j=6 checksum=54 time=0.000120338"
+  },
+  {
+    "tile": 128,
+    "threads": 2,
+    "n": 63,
+    "m": 65,
+    "output": "best=21 i=8 j=35 checksum=8088 time=0.000088020"
+  },
+  {
+    "tile": 128,
+    "threads": 2,
+    "n": 65,
+    "m": 63,
+    "output": "best=21 i=8 j=35 checksum=7953 time=0.000087647"
+  },
+  {
+    "tile": 128,
+    "threads": 2,
+    "n": 129,
+    "m": 131,
+    "output": "best=24 i=102 j=51 checksum=35490 time=0.000130695"
+  },
+  {
+    "tile": 128,
+    "threads": 2,
+    "n": 131,
+    "m": 129,
+    "output": "best=24 i=102 j=51 checksum=35742 time=0.000165120"
+  },
+  {
+    "tile": 128,
+    "threads": 2,
+    "n": 1,
+    "m": 257,
+    "output": "best=3 i=1 j=2 checksum=189 time=0.000092424"
+  },
+  {
+    "tile": 128,
+    "threads": 2,
+    "n": 257,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=204 time=0.000094522"
+  },
+  {
+    "tile": 256,
+    "threads": 1,
+    "n": 1,
+    "m": 1,
+    "output": "best=0 i=1 j=1 checksum=0 time=0.000004241"
+  },
+  {
+    "tile": 256,
+    "threads": 1,
+    "n": 1,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=3 time=0.000008111"
+  },
+  {
+    "tile": 256,
+    "threads": 1,
+    "n": 1,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=3 time=0.000007542"
+  },
+  {
+    "tile": 256,
+    "threads": 1,
+    "n": 1,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000004217"
+  },
+  {
+    "tile": 256,
+    "threads": 1,
+    "n": 1,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000006613"
+  },
+  {
+    "tile": 256,
+    "threads": 1,
+    "n": 1,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000006106"
+  },
+  {
+    "tile": 256,
+    "threads": 1,
+    "n": 1,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000004372"
+  },
+  {
+    "tile": 256,
+    "threads": 1,
+    "n": 1,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000006175"
+  },
+  {
+    "tile": 256,
+    "threads": 1,
+    "n": 2,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=3 time=0.000007749"
+  },
+  {
+    "tile": 256,
+    "threads": 1,
+    "n": 2,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000004495"
+  },
+  {
+    "tile": 256,
+    "threads": 1,
+    "n": 2,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000004813"
+  },
+  {
+    "tile": 256,
+    "threads": 1,
+    "n": 2,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000004199"
+  },
+  {
+    "tile": 256,
+    "threads": 1,
+    "n": 2,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000006139"
+  },
+  {
+    "tile": 256,
+    "threads": 1,
+    "n": 2,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000005918"
+  },
+  {
+    "tile": 256,
+    "threads": 1,
+    "n": 2,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000005712"
+  },
+  {
+    "tile": 256,
+    "threads": 1,
+    "n": 2,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000012344"
+  },
+  {
+    "tile": 256,
+    "threads": 1,
+    "n": 3,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=3 time=0.000007697"
+  },
+  {
+    "tile": 256,
+    "threads": 1,
+    "n": 3,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000006542"
+  },
+  {
+    "tile": 256,
+    "threads": 1,
+    "n": 3,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000004410"
+  },
+  {
+    "tile": 256,
+    "threads": 1,
+    "n": 3,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000007995"
+  },
+  {
+    "tile": 256,
+    "threads": 1,
+    "n": 3,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000005814"
+  },
+  {
+    "tile": 256,
+    "threads": 1,
+    "n": 3,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000005233"
+  },
+  {
+    "tile": 256,
+    "threads": 1,
+    "n": 3,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=18 time=0.000004498"
+  },
+  {
+    "tile": 256,
+    "threads": 1,
+    "n": 3,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=21 time=0.000007821"
+  },
+  {
+    "tile": 256,
+    "threads": 1,
+    "n": 4,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=3 time=0.000006333"
+  },
+  {
+    "tile": 256,
+    "threads": 1,
+    "n": 4,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000005995"
+  },
+  {
+    "tile": 256,
+    "threads": 1,
+    "n": 4,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000007654"
+  },
+  {
+    "tile": 256,
+    "threads": 1,
+    "n": 4,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000006338"
+  },
+  {
+    "tile": 256,
+    "threads": 1,
+    "n": 4,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000005317"
+  },
+  {
+    "tile": 256,
+    "threads": 1,
+    "n": 4,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=18 time=0.000007721"
+  },
+  {
+    "tile": 256,
+    "threads": 1,
+    "n": 4,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=24 time=0.000007853"
+  },
+  {
+    "tile": 256,
+    "threads": 1,
+    "n": 4,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=27 time=0.000008814"
+  },
+  {
+    "tile": 256,
+    "threads": 1,
+    "n": 5,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=3 time=0.000008731"
+  },
+  {
+    "tile": 256,
+    "threads": 1,
+    "n": 5,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000006424"
+  },
+  {
+    "tile": 256,
+    "threads": 1,
+    "n": 5,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000004140"
+  },
+  {
+    "tile": 256,
+    "threads": 1,
+    "n": 5,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000006432"
+  },
+  {
+    "tile": 256,
+    "threads": 1,
+    "n": 5,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=18 time=0.000004371"
+  },
+  {
+    "tile": 256,
+    "threads": 1,
+    "n": 5,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=21 time=0.000006081"
+  },
+  {
+    "tile": 256,
+    "threads": 1,
+    "n": 5,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=27 time=0.000006430"
+  },
+  {
+    "tile": 256,
+    "threads": 1,
+    "n": 5,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=30 time=0.000004870"
+  },
+  {
+    "tile": 256,
+    "threads": 1,
+    "n": 6,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=6 time=0.000007586"
+  },
+  {
+    "tile": 256,
+    "threads": 1,
+    "n": 6,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000007609"
+  },
+  {
+    "tile": 256,
+    "threads": 1,
+    "n": 6,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000007918"
+  },
+  {
+    "tile": 256,
+    "threads": 1,
+    "n": 6,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000004228"
+  },
+  {
+    "tile": 256,
+    "threads": 1,
+    "n": 6,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=21 time=0.000004592"
+  },
+  {
+    "tile": 256,
+    "threads": 1,
+    "n": 6,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=24 time=0.000008143"
+  },
+  {
+    "tile": 256,
+    "threads": 1,
+    "n": 6,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=30 time=0.000008995"
+  },
+  {
+    "tile": 256,
+    "threads": 1,
+    "n": 6,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=36 time=0.000004873"
+  },
+  {
+    "tile": 256,
+    "threads": 1,
+    "n": 7,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=6 time=0.000009096"
+  },
+  {
+    "tile": 256,
+    "threads": 1,
+    "n": 7,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000005697"
+  },
+  {
+    "tile": 256,
+    "threads": 1,
+    "n": 7,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000007818"
+  },
+  {
+    "tile": 256,
+    "threads": 1,
+    "n": 7,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000004587"
+  },
+  {
+    "tile": 256,
+    "threads": 1,
+    "n": 7,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=24 time=0.000005861"
+  },
+  {
+    "tile": 256,
+    "threads": 1,
+    "n": 7,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=27 time=0.000008637"
+  },
+  {
+    "tile": 256,
+    "threads": 1,
+    "n": 7,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=36 time=0.000006393"
+  },
+  {
+    "tile": 256,
+    "threads": 1,
+    "n": 7,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=42 time=0.000005237"
+  },
+  {
+    "tile": 256,
+    "threads": 1,
+    "n": 8,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=6 time=0.000006076"
+  },
+  {
+    "tile": 256,
+    "threads": 1,
+    "n": 8,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000006055"
+  },
+  {
+    "tile": 256,
+    "threads": 1,
+    "n": 8,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000006791"
+  },
+  {
+    "tile": 256,
+    "threads": 1,
+    "n": 8,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=21 time=0.000006670"
+  },
+  {
+    "tile": 256,
+    "threads": 1,
+    "n": 8,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=30 time=0.000006066"
+  },
+  {
+    "tile": 256,
+    "threads": 1,
+    "n": 8,
+    "m": 6,
+    "output": "best=6 i=8 j=6 checksum=39 time=0.000005015"
+  },
+  {
+    "tile": 256,
+    "threads": 1,
+    "n": 8,
+    "m": 7,
+    "output": "best=6 i=8 j=6 checksum=48 time=0.000006613"
+  },
+  {
+    "tile": 256,
+    "threads": 1,
+    "n": 8,
+    "m": 8,
+    "output": "best=6 i=8 j=6 checksum=54 time=0.000006405"
+  },
+  {
+    "tile": 256,
+    "threads": 1,
+    "n": 63,
+    "m": 65,
+    "output": "best=21 i=8 j=35 checksum=8088 time=0.000019318"
+  },
+  {
+    "tile": 256,
+    "threads": 1,
+    "n": 65,
+    "m": 63,
+    "output": "best=21 i=8 j=35 checksum=7953 time=0.000017156"
+  },
+  {
+    "tile": 256,
+    "threads": 1,
+    "n": 129,
+    "m": 131,
+    "output": "best=24 i=102 j=51 checksum=35490 time=0.000053020"
+  },
+  {
+    "tile": 256,
+    "threads": 1,
+    "n": 131,
+    "m": 129,
+    "output": "best=24 i=102 j=51 checksum=35742 time=0.000051644"
+  },
+  {
+    "tile": 256,
+    "threads": 1,
+    "n": 1,
+    "m": 257,
+    "output": "best=3 i=1 j=2 checksum=189 time=0.000009738"
+  },
+  {
+    "tile": 256,
+    "threads": 1,
+    "n": 257,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=204 time=0.000008746"
+  },
+  {
+    "tile": 256,
+    "threads": 2,
+    "n": 1,
+    "m": 1,
+    "output": "best=0 i=1 j=1 checksum=0 time=0.000088212"
+  },
+  {
+    "tile": 256,
+    "threads": 2,
+    "n": 1,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=3 time=0.000087236"
+  },
+  {
+    "tile": 256,
+    "threads": 2,
+    "n": 1,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=3 time=0.000087007"
+  },
+  {
+    "tile": 256,
+    "threads": 2,
+    "n": 1,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000105552"
+  },
+  {
+    "tile": 256,
+    "threads": 2,
+    "n": 1,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000089598"
+  },
+  {
+    "tile": 256,
+    "threads": 2,
+    "n": 1,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000084226"
+  },
+  {
+    "tile": 256,
+    "threads": 2,
+    "n": 1,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000081947"
+  },
+  {
+    "tile": 256,
+    "threads": 2,
+    "n": 1,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000090836"
+  },
+  {
+    "tile": 256,
+    "threads": 2,
+    "n": 2,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=3 time=0.000092342"
+  },
+  {
+    "tile": 256,
+    "threads": 2,
+    "n": 2,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000087917"
+  },
+  {
+    "tile": 256,
+    "threads": 2,
+    "n": 2,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000087114"
+  },
+  {
+    "tile": 256,
+    "threads": 2,
+    "n": 2,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000125276"
+  },
+  {
+    "tile": 256,
+    "threads": 2,
+    "n": 2,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000112530"
+  },
+  {
+    "tile": 256,
+    "threads": 2,
+    "n": 2,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000098559"
+  },
+  {
+    "tile": 256,
+    "threads": 2,
+    "n": 2,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000088818"
+  },
+  {
+    "tile": 256,
+    "threads": 2,
+    "n": 2,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000088464"
+  },
+  {
+    "tile": 256,
+    "threads": 2,
+    "n": 3,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=3 time=0.000085399"
+  },
+  {
+    "tile": 256,
+    "threads": 2,
+    "n": 3,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000088704"
+  },
+  {
+    "tile": 256,
+    "threads": 2,
+    "n": 3,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000091125"
+  },
+  {
+    "tile": 256,
+    "threads": 2,
+    "n": 3,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000086427"
+  },
+  {
+    "tile": 256,
+    "threads": 2,
+    "n": 3,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000087776"
+  },
+  {
+    "tile": 256,
+    "threads": 2,
+    "n": 3,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000118830"
+  },
+  {
+    "tile": 256,
+    "threads": 2,
+    "n": 3,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=18 time=0.000091196"
+  },
+  {
+    "tile": 256,
+    "threads": 2,
+    "n": 3,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=21 time=0.000086134"
+  },
+  {
+    "tile": 256,
+    "threads": 2,
+    "n": 4,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=3 time=0.000080674"
+  },
+  {
+    "tile": 256,
+    "threads": 2,
+    "n": 4,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000090681"
+  },
+  {
+    "tile": 256,
+    "threads": 2,
+    "n": 4,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000083979"
+  },
+  {
+    "tile": 256,
+    "threads": 2,
+    "n": 4,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000104308"
+  },
+  {
+    "tile": 256,
+    "threads": 2,
+    "n": 4,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000099943"
+  },
+  {
+    "tile": 256,
+    "threads": 2,
+    "n": 4,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=18 time=0.000092685"
+  },
+  {
+    "tile": 256,
+    "threads": 2,
+    "n": 4,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=24 time=0.000088082"
+  },
+  {
+    "tile": 256,
+    "threads": 2,
+    "n": 4,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=27 time=0.000094513"
+  },
+  {
+    "tile": 256,
+    "threads": 2,
+    "n": 5,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=3 time=0.000086780"
+  },
+  {
+    "tile": 256,
+    "threads": 2,
+    "n": 5,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=6 time=0.000072330"
+  },
+  {
+    "tile": 256,
+    "threads": 2,
+    "n": 5,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000090612"
+  },
+  {
+    "tile": 256,
+    "threads": 2,
+    "n": 5,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000087103"
+  },
+  {
+    "tile": 256,
+    "threads": 2,
+    "n": 5,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=18 time=0.000085535"
+  },
+  {
+    "tile": 256,
+    "threads": 2,
+    "n": 5,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=21 time=0.002672329"
+  },
+  {
+    "tile": 256,
+    "threads": 2,
+    "n": 5,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=27 time=0.004847023"
+  },
+  {
+    "tile": 256,
+    "threads": 2,
+    "n": 5,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=30 time=0.000794890"
+  },
+  {
+    "tile": 256,
+    "threads": 2,
+    "n": 6,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=6 time=0.000126041"
+  },
+  {
+    "tile": 256,
+    "threads": 2,
+    "n": 6,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.006216682"
+  },
+  {
+    "tile": 256,
+    "threads": 2,
+    "n": 6,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.001926520"
+  },
+  {
+    "tile": 256,
+    "threads": 2,
+    "n": 6,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000145702"
+  },
+  {
+    "tile": 256,
+    "threads": 2,
+    "n": 6,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=21 time=0.000097341"
+  },
+  {
+    "tile": 256,
+    "threads": 2,
+    "n": 6,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=24 time=0.000089837"
+  },
+  {
+    "tile": 256,
+    "threads": 2,
+    "n": 6,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=30 time=0.000082949"
+  },
+  {
+    "tile": 256,
+    "threads": 2,
+    "n": 6,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=36 time=0.000111504"
+  },
+  {
+    "tile": 256,
+    "threads": 2,
+    "n": 7,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=6 time=0.000110024"
+  },
+  {
+    "tile": 256,
+    "threads": 2,
+    "n": 7,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=9 time=0.000088683"
+  },
+  {
+    "tile": 256,
+    "threads": 2,
+    "n": 7,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000091183"
+  },
+  {
+    "tile": 256,
+    "threads": 2,
+    "n": 7,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000100313"
+  },
+  {
+    "tile": 256,
+    "threads": 2,
+    "n": 7,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=24 time=0.000088209"
+  },
+  {
+    "tile": 256,
+    "threads": 2,
+    "n": 7,
+    "m": 6,
+    "output": "best=3 i=1 j=2 checksum=27 time=0.000089684"
+  },
+  {
+    "tile": 256,
+    "threads": 2,
+    "n": 7,
+    "m": 7,
+    "output": "best=3 i=1 j=2 checksum=36 time=0.000084470"
+  },
+  {
+    "tile": 256,
+    "threads": 2,
+    "n": 7,
+    "m": 8,
+    "output": "best=3 i=1 j=2 checksum=42 time=0.000086466"
+  },
+  {
+    "tile": 256,
+    "threads": 2,
+    "n": 8,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=6 time=0.000088584"
+  },
+  {
+    "tile": 256,
+    "threads": 2,
+    "n": 8,
+    "m": 2,
+    "output": "best=3 i=1 j=2 checksum=12 time=0.000087444"
+  },
+  {
+    "tile": 256,
+    "threads": 2,
+    "n": 8,
+    "m": 3,
+    "output": "best=3 i=1 j=2 checksum=15 time=0.000087803"
+  },
+  {
+    "tile": 256,
+    "threads": 2,
+    "n": 8,
+    "m": 4,
+    "output": "best=3 i=1 j=2 checksum=21 time=0.000093850"
+  },
+  {
+    "tile": 256,
+    "threads": 2,
+    "n": 8,
+    "m": 5,
+    "output": "best=3 i=1 j=2 checksum=30 time=0.000095335"
+  },
+  {
+    "tile": 256,
+    "threads": 2,
+    "n": 8,
+    "m": 6,
+    "output": "best=6 i=8 j=6 checksum=39 time=0.000096787"
+  },
+  {
+    "tile": 256,
+    "threads": 2,
+    "n": 8,
+    "m": 7,
+    "output": "best=6 i=8 j=6 checksum=48 time=0.000090952"
+  },
+  {
+    "tile": 256,
+    "threads": 2,
+    "n": 8,
+    "m": 8,
+    "output": "best=6 i=8 j=6 checksum=54 time=0.000085927"
+  },
+  {
+    "tile": 256,
+    "threads": 2,
+    "n": 63,
+    "m": 65,
+    "output": "best=21 i=8 j=35 checksum=8088 time=0.000123289"
+  },
+  {
+    "tile": 256,
+    "threads": 2,
+    "n": 65,
+    "m": 63,
+    "output": "best=21 i=8 j=35 checksum=7953 time=0.000093969"
+  },
+  {
+    "tile": 256,
+    "threads": 2,
+    "n": 129,
+    "m": 131,
+    "output": "best=24 i=102 j=51 checksum=35490 time=0.000132240"
+  },
+  {
+    "tile": 256,
+    "threads": 2,
+    "n": 131,
+    "m": 129,
+    "output": "best=24 i=102 j=51 checksum=35742 time=0.000127089"
+  },
+  {
+    "tile": 256,
+    "threads": 2,
+    "n": 1,
+    "m": 257,
+    "output": "best=3 i=1 j=2 checksum=189 time=0.000105563"
+  },
+  {
+    "tile": 256,
+    "threads": 2,
+    "n": 257,
+    "m": 1,
+    "output": "best=3 i=2 j=1 checksum=204 time=0.000112021"
+  }
+]

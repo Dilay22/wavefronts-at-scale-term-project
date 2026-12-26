@@ -1,0 +1,15 @@
+$ /usr/bin/python3 benchmark_openmp.py
+sw_sequential threads 1 tile 0 median 0.248829 speedup 1.0
+sw_omp_diagonal threads 1 tile 0 median 0.451395 speedup 0.551
+sw_omp_diagonal threads 2 tile 0 median 0.431487 speedup 0.577
+sw_omp_tiled threads 1 tile 16 median 0.30758 speedup 0.809
+sw_omp_tiled threads 1 tile 32 median 0.315252 speedup 0.789
+sw_omp_tiled threads 1 tile 64 median 0.287906 speedup 0.864
+sw_omp_tiled threads 1 tile 128 median 0.295699 speedup 0.841
+sw_omp_tiled threads 1 tile 256 median 0.282229 speedup 0.882
+sw_omp_tiled threads 2 tile 16 median 0.287394 speedup 0.866
+sw_omp_tiled threads 2 tile 32 median 0.272967 speedup 0.912
+sw_omp_tiled threads 2 tile 64 median 0.25963 speedup 0.958
+sw_omp_tiled threads 2 tile 128 median 0.248242 speedup 1.002
+sw_omp_tiled threads 2 tile 256 median 0.254699 speedup 0.977
+PASS: 65 measured runs; five per configuration; raw logs saved.

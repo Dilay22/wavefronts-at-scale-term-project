@@ -1,0 +1,133 @@
+{
+  "extension": "D3 skewed dependency",
+  "no_oral_defense_user_update": true,
+  "correctness_cases": 618,
+  "invalid_inputs": 4,
+  "primary_runs": 140,
+  "primary_size": [
+    10000,
+    10000
+  ],
+  "primary_baseline_seconds": 0.613842498,
+  "best_cpu": {
+    "1": {
+      "version": "sw_skew_omp_tiled",
+      "mode": "sheared",
+      "threads": 1,
+      "tile": 256,
+      "n": 10000,
+      "m": 10000,
+      "id": 5,
+      "runs": 5,
+      "median_seconds": 0.959143851,
+      "gcups": 0.10425964770116636,
+      "speedup_vs_skew_sequential": 0.6399900258548392
+    },
+    "2": {
+      "version": "sw_skew_omp_tiled",
+      "mode": "sheared",
+      "threads": 2,
+      "tile": 128,
+      "n": 10000,
+      "m": 10000,
+      "id": 5,
+      "runs": 5,
+      "median_seconds": 0.991637225,
+      "gcups": 0.10084333007970732,
+      "speedup_vs_skew_sequential": 0.6190192164276609
+    }
+  },
+  "best_gpu": {
+    "naive": {
+      "version": "sw_skew_cuda",
+      "mode": "naive",
+      "threads": 1,
+      "tile": 32,
+      "n": 10000,
+      "m": 10000,
+      "id": 5,
+      "runs": 5,
+      "median_seconds": 0.113877663,
+      "gcups": 0.8781353372170977,
+      "speedup_vs_skew_sequential": 5.390367889794156
+    },
+    "tiled": {
+      "version": "sw_skew_cuda",
+      "mode": "tiled",
+      "threads": 1,
+      "tile": 256,
+      "n": 10000,
+      "m": 10000,
+      "id": 5,
+      "runs": 5,
+      "median_seconds": 0.03004352,
+      "gcups": 3.3285047823956715,
+      "speedup_vs_skew_sequential": 20.431776902307053
+    },
+    "optimized": {
+      "version": "sw_skew_cuda",
+      "mode": "optimized",
+      "threads": 1,
+      "tile": 32,
+      "n": 10000,
+      "m": 10000,
+      "id": 5,
+      "runs": 5,
+      "median_seconds": 0.028182976,
+      "gcups": 3.548241321285588,
+      "speedup_vs_skew_sequential": 21.780613161647658
+    }
+  },
+  "large_size": [
+    100000,
+    100000
+  ],
+  "large_expected": [
+    96,
+    59061,
+    46932,
+    3023597533
+  ],
+  "large_sequential_median_seconds": 68.090751573,
+  "large_cuda_summary": [
+    {
+      "mode": "naive",
+      "tile": 32,
+      "n": 100000,
+      "m": 100000,
+      "id": 5,
+      "runs": 5,
+      "median_seconds": 1.361505005,
+      "gcups": 7.344813249511338,
+      "speedup_vs_skew_sequential": 50.011385432255544
+    },
+    {
+      "mode": "tiled",
+      "tile": 256,
+      "n": 100000,
+      "m": 100000,
+      "id": 5,
+      "runs": 5,
+      "median_seconds": 0.481527008,
+      "gcups": 20.76726711869088,
+      "speedup_vs_skew_sequential": 141.40588262289123
+    },
+    {
+      "mode": "optimized",
+      "tile": 32,
+      "n": 100000,
+      "m": 100000,
+      "id": 5,
+      "runs": 5,
+      "median_seconds": 0.61892041,
+      "gcups": 16.157166314809363,
+      "speedup_vs_skew_sequential": 110.01535976653284
+    }
+  ],
+  "large_gpu_runs": 15,
+  "large_cpu_runs": 5,
+  "schedule": "d=2*i+j; left and upper-right at d-1, above at d-2, diagonal at d-3; four rolling diagonals",
+  "tiling": "u=i, v=i+j; rectangular tiles in the sheared grid scheduled by tile_row+tile_col; two left halo columns and a top border; invalid padding cleared but not counted",
+  "comparison": "D3 solves a CHANGED recurrence. All D3 speedups use the D3 sequential baseline. Do not use original Smith-Waterman timings or answers as its correctness/performance baseline.",
+  "limitations": "One Colab T4; one CPU core with two hardware threads. CPU D3 scaling uses 10000-scale medians; target-sized GPU cases and a 100000x1000 CPU memory/correctness case are separate."
+}

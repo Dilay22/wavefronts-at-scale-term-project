@@ -1,0 +1,138 @@
+$ /usr/bin/python3 check_sequential.py build/sw_omp_tiled
+sw_omp_tiled 10 10 0
+best=4 i=3 j=5 checksum=53 time=0.000010020
+sw_omp_tiled 1000 1000 0
+best=22 i=356 j=813 checksum=1026557 time=0.002802493
+sw_omp_tiled 2000 3000 0
+best=24 i=1994 j=2135 checksum=6187447 time=0.016456736
+sw_omp_tiled 20000 20000 0
+best=32 i=4969 j=18131 checksum=411094352 time=1.122366509
+sw_omp_tiled 1 1 5
+best=0 i=1 j=1 checksum=0 time=0.000009587
+sw_omp_tiled 1 2 5
+best=3 i=1 j=2 checksum=3 time=0.000004303
+sw_omp_tiled 1 3 5
+best=3 i=1 j=2 checksum=3 time=0.000005877
+sw_omp_tiled 1 4 5
+best=3 i=1 j=2 checksum=6 time=0.000006563
+sw_omp_tiled 1 5 5
+best=3 i=1 j=2 checksum=6 time=0.000007734
+sw_omp_tiled 1 6 5
+best=3 i=1 j=2 checksum=9 time=0.000004864
+sw_omp_tiled 1 7 5
+best=3 i=1 j=2 checksum=9 time=0.000004486
+sw_omp_tiled 1 8 5
+best=3 i=1 j=2 checksum=9 time=0.000005941
+sw_omp_tiled 2 1 5
+best=3 i=2 j=1 checksum=3 time=0.000008870
+sw_omp_tiled 2 2 5
+best=3 i=1 j=2 checksum=6 time=0.000005738
+sw_omp_tiled 2 3 5
+best=3 i=1 j=2 checksum=6 time=0.000006022
+sw_omp_tiled 2 4 5
+best=3 i=1 j=2 checksum=9 time=0.000006041
+sw_omp_tiled 2 5 5
+best=3 i=1 j=2 checksum=9 time=0.000006104
+sw_omp_tiled 2 6 5
+best=3 i=1 j=2 checksum=12 time=0.000004431
+sw_omp_tiled 2 7 5
+best=3 i=1 j=2 checksum=12 time=0.000006426
+sw_omp_tiled 2 8 5
+best=3 i=1 j=2 checksum=15 time=0.000006368
+sw_omp_tiled 3 1 5
+best=3 i=2 j=1 checksum=3 time=0.000005942
+sw_omp_tiled 3 2 5
+best=3 i=1 j=2 checksum=6 time=0.000005769
+sw_omp_tiled 3 3 5
+best=3 i=1 j=2 checksum=6 time=0.000007728
+sw_omp_tiled 3 4 5
+best=3 i=1 j=2 checksum=9 time=0.000005929
+sw_omp_tiled 3 5 5
+best=3 i=1 j=2 checksum=12 time=0.000004628
+sw_omp_tiled 3 6 5
+best=3 i=1 j=2 checksum=15 time=0.000006854
+sw_omp_tiled 3 7 5
+best=3 i=1 j=2 checksum=18 time=0.000006477
+sw_omp_tiled 3 8 5
+best=3 i=1 j=2 checksum=21 time=0.000010685
+sw_omp_tiled 4 1 5
+best=3 i=2 j=1 checksum=3 time=0.000006016
+sw_omp_tiled 4 2 5
+best=3 i=1 j=2 checksum=6 time=0.000006392
+sw_omp_tiled 4 3 5
+best=3 i=1 j=2 checksum=6 time=0.000007922
+sw_omp_tiled 4 4 5
+best=3 i=1 j=2 checksum=9 time=0.000006436
+sw_omp_tiled 4 5 5
+best=3 i=1 j=2 checksum=15 time=0.000004401
+sw_omp_tiled 4 6 5
+best=3 i=1 j=2 checksum=18 time=0.000007986
+sw_omp_tiled 4 7 5
+best=3 i=1 j=2 checksum=24 time=0.000007826
+sw_omp_tiled 4 8 5
+best=3 i=1 j=2 checksum=27 time=0.000004944
+sw_omp_tiled 5 1 5
+best=3 i=2 j=1 checksum=3 time=0.000005979
+sw_omp_tiled 5 2 5
+best=3 i=1 j=2 checksum=6 time=0.000004558
+sw_omp_tiled 5 3 5
+best=3 i=1 j=2 checksum=9 time=0.000005880
+sw_omp_tiled 5 4 5
+best=3 i=1 j=2 checksum=12 time=0.000007870
+sw_omp_tiled 5 5 5
+best=3 i=1 j=2 checksum=18 time=0.000007885
+sw_omp_tiled 5 6 5
+best=3 i=1 j=2 checksum=21 time=0.000005403
+sw_omp_tiled 5 7 5
+best=3 i=1 j=2 checksum=27 time=0.000005584
+sw_omp_tiled 5 8 5
+best=3 i=1 j=2 checksum=30 time=0.000004844
+sw_omp_tiled 6 1 5
+best=3 i=2 j=1 checksum=6 time=0.000004153
+sw_omp_tiled 6 2 5
+best=3 i=1 j=2 checksum=9 time=0.000006172
+sw_omp_tiled 6 3 5
+best=3 i=1 j=2 checksum=12 time=0.000005100
+sw_omp_tiled 6 4 5
+best=3 i=1 j=2 checksum=15 time=0.000004281
+sw_omp_tiled 6 5 5
+best=3 i=1 j=2 checksum=21 time=0.000007907
+sw_omp_tiled 6 6 5
+best=3 i=1 j=2 checksum=24 time=0.000004590
+sw_omp_tiled 6 7 5
+best=3 i=1 j=2 checksum=30 time=0.000004950
+sw_omp_tiled 6 8 5
+best=3 i=1 j=2 checksum=36 time=0.000009214
+sw_omp_tiled 7 1 5
+best=3 i=2 j=1 checksum=6 time=0.000005747
+sw_omp_tiled 7 2 5
+best=3 i=1 j=2 checksum=9 time=0.000006057
+sw_omp_tiled 7 3 5
+best=3 i=1 j=2 checksum=12 time=0.000006197
+sw_omp_tiled 7 4 5
+best=3 i=1 j=2 checksum=15 time=0.000006286
+sw_omp_tiled 7 5 5
+best=3 i=1 j=2 checksum=24 time=0.000006528
+sw_omp_tiled 7 6 5
+best=3 i=1 j=2 checksum=27 time=0.000007966
+sw_omp_tiled 7 7 5
+best=3 i=1 j=2 checksum=36 time=0.000006389
+sw_omp_tiled 7 8 5
+best=3 i=1 j=2 checksum=42 time=0.000037824
+sw_omp_tiled 8 1 5
+best=3 i=2 j=1 checksum=6 time=0.000004952
+sw_omp_tiled 8 2 5
+best=3 i=1 j=2 checksum=12 time=0.000004460
+sw_omp_tiled 8 3 5
+best=3 i=1 j=2 checksum=15 time=0.000007923
+sw_omp_tiled 8 4 5
+best=3 i=1 j=2 checksum=21 time=0.000010612
+sw_omp_tiled 8 5 5
+best=3 i=1 j=2 checksum=30 time=0.000008112
+sw_omp_tiled 8 6 5
+best=6 i=8 j=6 checksum=39 time=0.000008518
+sw_omp_tiled 8 7 5
+best=6 i=8 j=6 checksum=48 time=0.000008346
+sw_omp_tiled 8 8 5
+best=6 i=8 j=6 checksum=54 time=0.000008954
+PASS: 4 public cases, 64 ID 5 oracle comparisons, and 4 invalid inputs

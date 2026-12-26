@@ -1,0 +1,23 @@
+Generating SQLite file /content/smith-waterman/logs/cuda/20261226T131512Z/large_cuda_trace.sqlite from /content/smith-waterman/logs/cuda/20261226T131512Z/large_cuda_trace.nsys-rep
+Processing [/content/smith-waterman/logs/cuda/20261226T131512Z/large_cuda_trace.sqlite] with [/opt/nvidia/nsight-compute/2025.3.1/host/target-linux-x64/reports/cuda_gpu_kern_sum.py]... 
+Time (%),Total Time (ns),Instances,Avg (ns),Med (ns),Min (ns),Max (ns),StdDev (ns),Name
+100.0,282489381,1563,180735.4,175580.0,17535,335930,87258.6,"<unnamed>::tile_register_kernel(const char *, const char *, unsigned long, unsigned long, unsigned long, unsigned long, unsigned long, int *, int *, Scoring, <unnamed>::Partial *)"
+0.0,3168,1,3168.0,3168.0,3168,3168,0.0,"<unnamed>::finish_results(const <unnamed>::Partial *, unsigned long, <unnamed>::Partial *)"
+0.0,1440,1,1440.0,1440.0,1440,1440,0.0,"<unnamed>::initialize(<unnamed>::Partial *, unsigned long)"
+
+Processing [/content/smith-waterman/logs/cuda/20261226T131512Z/large_cuda_trace.sqlite] with [/opt/nvidia/nsight-compute/2025.3.1/host/target-linux-x64/reports/cuda_api_sum.py]... 
+Time (%),Total Time (ns),Num Calls,Avg (ns),Med (ns),Min (ns),Max (ns),StdDev (ns),Name
+48.6,213152475,1,213152475.0,213152475.0,213152475,213152475,0.0,cudaEventSynchronize
+35.4,155085897,7,22155128.1,4825.0,4277,154889616,58530438.0,cudaFree
+15.7,68924614,1565,44041.3,5991.0,4796,967153,71087.2,cudaLaunchKernel
+0.1,306642,1565,195.9,199.0,105,614,23.4,cuKernelGetName
+0.1,258568,2,129284.0,129284.0,17946,240622,157455.7,cudaEventRecord
+0.0,198734,1,198734.0,198734.0,198734,198734,0.0,cuLibraryLoadData
+0.0,180605,6,30100.8,6913.5,4393,148045,57811.3,cudaMalloc
+0.0,171396,3,57132.0,64229.0,40080,67087,14836.4,cudaMemcpy
+0.0,23950,2,11975.0,11975.0,7569,16381,6231.0,cudaMemsetAsync
+0.0,13020,2,6510.0,6510.0,1012,12008,7775.3,cudaEventCreate
+0.0,3651,2,1825.5,1825.5,1017,2634,1143.4,cudaEventDestroy
+0.0,2659,3,886.3,877.0,790,992,101.3,cuLibraryGetKernel
+0.0,969,1,969.0,969.0,969,969,0.0,cuModuleGetLoadingMode
+

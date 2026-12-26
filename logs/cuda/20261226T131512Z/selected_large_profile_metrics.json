@@ -1,0 +1,50 @@
+[
+  {
+    "section": "GPU Speed Of Light Throughput",
+    "metric": "DRAM Throughput",
+    "unit": "%",
+    "value": "0.67"
+  },
+  {
+    "section": "GPU Speed Of Light Throughput",
+    "metric": "Duration",
+    "unit": "ns",
+    "value": "804,032"
+  },
+  {
+    "section": "GPU Speed Of Light Throughput",
+    "metric": "Compute (SM) Throughput",
+    "unit": "%",
+    "value": "76.66"
+  },
+  {
+    "section": "Warp State Statistics",
+    "metric": "Avg. Active Threads Per Warp",
+    "unit": "",
+    "value": "28.77"
+  },
+  {
+    "section": "Warp State Statistics",
+    "metric": "Avg. Not Predicated Off Threads Per Warp",
+    "unit": "",
+    "value": "23.10"
+  },
+  {
+    "section": "Launch Statistics",
+    "metric": "Grid Size",
+    "unit": "",
+    "value": "782"
+  },
+  {
+    "section": "Launch Statistics",
+    "metric": "Waves Per SM",
+    "unit": "",
+    "value": "2.44"
+  },
+  {
+    "section": "Occupancy",
+    "metric": "Achieved Occupancy",
+    "unit": "%",
+    "value": "87.24"
+  }
+]

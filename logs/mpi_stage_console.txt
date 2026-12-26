@@ -1,0 +1,60 @@
+MPI C++ sources and experiment script installed in /content/smith-waterman
+MPI experiments started: /content/smith-waterman/logs/mpi/20261226T125647Z
+Traceback (most recent call last):
+  File "/content/smith-waterman/run_mpi_stage.py", line 82, in <module>
+    answer,_,_=align('sw_mpi',n,m,0,p=p,bh=128,label='public_correctness')
+               ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/content/smith-waterman/run_mpi_stage.py", line 36, in align
+    result=run(args,label)
+  File "/content/smith-waterman/run_mpi_stage.py", line 30, in run
+    raise RuntimeError(f'{label}: {result.stderr}\n{result.stdout}')
+RuntimeError: public_correctness: --------------------------------------------------------------------------
+There are not enough slots available in the system to satisfy the 2
+slots that were requested by the application:
+
+  /content/smith-waterman/build/sw_mpi
+
+Either request fewer slots for your application, or make more slots
+available for use.
+
+A "slot" is the Open MPI term for an allocatable unit where we can
+launch a process.  The number of slots available are defined by the
+environment in which Open MPI processes are run:
+
+  1. Hostfile, via "slots=N" clauses (N defaults to number of
+     processor cores if not provided)
+  2. The --host command line parameter, via a ":N" suffix on the
+     hostname (N defaults to 1 if not provided)
+  3. Resource manager (e.g., SLURM, PBS/Torque, LSF, etc.)
+  4. If none of a hostfile, the --host command line parameter, or an
+     RM is present, Open MPI defaults to the number of processor cores
+
+In all the above cases, if you want Open MPI to default to the number
+of hardware threads instead of the number of processor cores, use the
+--use-hwthread-cpus option.
+
+Alternatively, you can use the --oversubscribe option to ignore the
+number of available slots when deciding the number of processes to
+launch.
+--------------------------------------------------------------------------
+
+
+Traceback (most recent call last):
+  File "/content/smith-waterman/mpi_phase_bootstrap.py", line 12, in <module>
+    subprocess.run([sys.executable,str(root/'run_mpi_stage.py')],check=True)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['/usr/bin/python3', '/content/smith-waterman/run_mpi_stage.py']' returned non-zero exit status 1.
+MPI experiments started: /content/smith-waterman/logs/mpi/20261226T125744Z
+PASS: 4 public cases at 1 and 2 ranks.
+PASS: 120 MPI correctness cases and 4 invalid inputs.
+Ping-pong fit: {"alpha_seconds": 0.0, "beta_seconds_per_byte": 1.4690892781669072e-10, "r2": 0.9951791184947915, "unconstrained_alpha_seconds": -3.0591977033910536e-06, "unconstrained_beta_seconds_per_byte": 1.471824413971519e-10, "method": "Nonnegative least squares on median of five RTT/2 batches per size; all 25 sizes equally weighted", "scope": "Two ranks on one Colab VM; shared-memory transport; not inter-node network latency"}
+Model predicts block height 1 from own measured constants.
+MPI benchmark repetition 1/5 complete.
+MPI benchmark repetition 2/5 complete.
+MPI benchmark repetition 3/5 complete.
+MPI benchmark repetition 4/5 complete.
+MPI benchmark repetition 5/5 complete.
+MPI_STAGE_COMPLETE {"correctness_cases": 120, "invalid_inputs": 4, "pingpong_sizes": 25, "pingpong_batches_per_size": 5, "benchmark_repetitions": 5, "best_measured_bh": 256, "predicted_bh": 1, "strong_scaling": [{"ranks": 1, "n": 10000, "m": 10000, "bh": 128, "id": 5, "runs": 5, "median_seconds": 0.293646511, "gcups": 0.3405455071114398, "speedup_vs_sequential": 0.8469230713931418, "efficiency_vs_sequential": 0.8469230713931418, "speedup_vs_mpi1": 1.0, "efficiency_vs_mpi1": 1.0}, {"ranks": 2, "n": 10000, "m": 10000, "bh": 256, "id": 5, "runs": 5, "median_seconds": 0.270111589, "gcups": 0.37021736227689217, "speedup_vs_sequential": 0.9207157897990079, "efficiency_vs_sequential": 0.46035789489950396, "speedup_vs_mpi1": 1.087130367442324, "efficiency_vs_mpi1": 0.543565183721162}], "weak_scaling": [{"ranks": 1, "n": 10000, "m": 5000, "bh": 128, "id": 5, "runs": 5, "cells_per_rank": 50000000, "median_seconds": 0.145348392, "scaled_speedup": 1.0, "weak_efficiency": 1.0}, {"ranks": 2, "n": 10000, "m": 10000, "bh": 256, "id": 5, "runs": 5, "cells_per_rank": 50000000, "median_seconds": 0.270111589, "scaled_speedup": 1.0762099659485547, "weak_efficiency": 0.5381049829742773}], "fit": {"alpha_seconds": 0.0, "beta_seconds_per_byte": 1.4690892781669072e-10, "r2": 0.9951791184947915, "unconstrained_alpha_seconds": -3.0591977033910536e-06, "unconstrained_beta_seconds_per_byte": 1.471824413971519e-10, "method": "Nonnegative least squares on median of five RTT/2 batches per size; all 25 sizes equally weighted", "scope": "Two ranks on one Colab VM; shared-memory transport; not inter-node network latency"}, "limitations": "Single Colab VM, 2 exposed logical processors. MPI ranks limited to 1/2. No inter-node measurements. Initial performance cases are 10000x10000, not final 100000x100000. Model is tested, not assumed accurate."}

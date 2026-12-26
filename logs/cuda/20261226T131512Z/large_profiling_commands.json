@@ -1,0 +1,65 @@
+{
+  "n": 100000,
+  "m": 100000,
+  "mode": "optimized",
+  "tile": 128,
+  "matching_kernel_launch_skip": 781,
+  "runs": [
+    {
+      "command": [
+        "ncu",
+        "--target-processes",
+        "all",
+        "--kernel-name",
+        "regex:tile_register_kernel",
+        "--launch-skip",
+        "781",
+        "--launch-count",
+        "1",
+        "--set",
+        "basic",
+        "--section",
+        "WarpStateStats",
+        "--csv",
+        "build/sw_cuda",
+        "100000",
+        "100000",
+        "5"
+      ],
+      "returncode": 0,
+      "output_file": "nsight_compute_large.txt"
+    },
+    {
+      "command": [
+        "nsys",
+        "profile",
+        "--force-overwrite=true",
+        "--sample=none",
+        "--cpuctxsw=none",
+        "--trace=cuda",
+        "--output",
+        "/content/smith-waterman/logs/cuda/20261226T131512Z/large_cuda_trace",
+        "build/sw_cuda",
+        "100000",
+        "100000",
+        "5"
+      ],
+      "returncode": 0,
+      "output_file": "nsight_systems_large.txt"
+    },
+    {
+      "command": [
+        "nsys",
+        "stats",
+        "--report",
+        "cuda_gpu_kern_sum,cuda_api_sum",
+        "--format",
+        "csv",
+        "/content/smith-waterman/logs/cuda/20261226T131512Z/large_cuda_trace.nsys-rep"
+      ],
+      "returncode": 0,
+      "output_file": "nsight_systems_large_stats.txt"
+    }
+  ],
+  "warning": "Profiled application times are instrumentation affected and excluded from unprofiled five-run medians."
+}

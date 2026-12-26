@@ -1,0 +1,138 @@
+$ /usr/bin/python3 check_sequential.py build/sw_omp_diagonal
+sw_omp_diagonal 10 10 0
+best=4 i=3 j=5 checksum=53 time=0.000011828
+sw_omp_diagonal 1000 1000 0
+best=22 i=356 j=813 checksum=1026557 time=0.004749876
+sw_omp_diagonal 2000 3000 0
+best=24 i=1994 j=2135 checksum=6187447 time=0.026049832
+sw_omp_diagonal 20000 20000 0
+best=32 i=4969 j=18131 checksum=411094352 time=1.747896741
+sw_omp_diagonal 1 1 5
+best=0 i=1 j=1 checksum=0 time=0.000008347
+sw_omp_diagonal 1 2 5
+best=3 i=1 j=2 checksum=3 time=0.000005592
+sw_omp_diagonal 1 3 5
+best=3 i=1 j=2 checksum=3 time=0.000005669
+sw_omp_diagonal 1 4 5
+best=3 i=1 j=2 checksum=6 time=0.000006068
+sw_omp_diagonal 1 5 5
+best=3 i=1 j=2 checksum=6 time=0.000004450
+sw_omp_diagonal 1 6 5
+best=3 i=1 j=2 checksum=9 time=0.000006208
+sw_omp_diagonal 1 7 5
+best=3 i=1 j=2 checksum=9 time=0.000004517
+sw_omp_diagonal 1 8 5
+best=3 i=1 j=2 checksum=9 time=0.000007080
+sw_omp_diagonal 2 1 5
+best=3 i=2 j=1 checksum=3 time=0.000003833
+sw_omp_diagonal 2 2 5
+best=3 i=1 j=2 checksum=6 time=0.000007620
+sw_omp_diagonal 2 3 5
+best=3 i=1 j=2 checksum=6 time=0.000007173
+sw_omp_diagonal 2 4 5
+best=3 i=1 j=2 checksum=9 time=0.000005601
+sw_omp_diagonal 2 5 5
+best=3 i=1 j=2 checksum=9 time=0.000006183
+sw_omp_diagonal 2 6 5
+best=3 i=1 j=2 checksum=12 time=0.000007735
+sw_omp_diagonal 2 7 5
+best=3 i=1 j=2 checksum=12 time=0.000004775
+sw_omp_diagonal 2 8 5
+best=3 i=1 j=2 checksum=15 time=0.000004918
+sw_omp_diagonal 3 1 5
+best=3 i=2 j=1 checksum=3 time=0.000003742
+sw_omp_diagonal 3 2 5
+best=3 i=1 j=2 checksum=6 time=0.000009820
+sw_omp_diagonal 3 3 5
+best=3 i=1 j=2 checksum=6 time=0.000007839
+sw_omp_diagonal 3 4 5
+best=3 i=1 j=2 checksum=9 time=0.000004845
+sw_omp_diagonal 3 5 5
+best=3 i=1 j=2 checksum=12 time=0.000007840
+sw_omp_diagonal 3 6 5
+best=3 i=1 j=2 checksum=15 time=0.000006246
+sw_omp_diagonal 3 7 5
+best=3 i=1 j=2 checksum=18 time=0.000020207
+sw_omp_diagonal 3 8 5
+best=3 i=1 j=2 checksum=21 time=0.000008465
+sw_omp_diagonal 4 1 5
+best=3 i=2 j=1 checksum=3 time=0.000005798
+sw_omp_diagonal 4 2 5
+best=3 i=1 j=2 checksum=6 time=0.000005887
+sw_omp_diagonal 4 3 5
+best=3 i=1 j=2 checksum=6 time=0.000007873
+sw_omp_diagonal 4 4 5
+best=3 i=1 j=2 checksum=9 time=0.000008519
+sw_omp_diagonal 4 5 5
+best=3 i=1 j=2 checksum=15 time=0.000004748
+sw_omp_diagonal 4 6 5
+best=3 i=1 j=2 checksum=18 time=0.000004836
+sw_omp_diagonal 4 7 5
+best=3 i=1 j=2 checksum=24 time=0.000008732
+sw_omp_diagonal 4 8 5
+best=3 i=1 j=2 checksum=27 time=0.000010765
+sw_omp_diagonal 5 1 5
+best=3 i=2 j=1 checksum=3 time=0.000005890
+sw_omp_diagonal 5 2 5
+best=3 i=1 j=2 checksum=6 time=0.000004747
+sw_omp_diagonal 5 3 5
+best=3 i=1 j=2 checksum=9 time=0.000004631
+sw_omp_diagonal 5 4 5
+best=3 i=1 j=2 checksum=12 time=0.000006521
+sw_omp_diagonal 5 5 5
+best=3 i=1 j=2 checksum=18 time=0.000005016
+sw_omp_diagonal 5 6 5
+best=3 i=1 j=2 checksum=21 time=0.000007122
+sw_omp_diagonal 5 7 5
+best=3 i=1 j=2 checksum=27 time=0.000009024
+sw_omp_diagonal 5 8 5
+best=3 i=1 j=2 checksum=30 time=0.000006276
+sw_omp_diagonal 6 1 5
+best=3 i=2 j=1 checksum=6 time=0.000005559
+sw_omp_diagonal 6 2 5
+best=3 i=1 j=2 checksum=9 time=0.000009248
+sw_omp_diagonal 6 3 5
+best=3 i=1 j=2 checksum=12 time=0.000004761
+sw_omp_diagonal 6 4 5
+best=3 i=1 j=2 checksum=15 time=0.000006412
+sw_omp_diagonal 6 5 5
+best=3 i=1 j=2 checksum=21 time=0.000008497
+sw_omp_diagonal 6 6 5
+best=3 i=1 j=2 checksum=24 time=0.000007588
+sw_omp_diagonal 6 7 5
+best=3 i=1 j=2 checksum=30 time=0.000005785
+sw_omp_diagonal 6 8 5
+best=3 i=1 j=2 checksum=36 time=0.000008230
+sw_omp_diagonal 7 1 5
+best=3 i=2 j=1 checksum=6 time=0.000005891
+sw_omp_diagonal 7 2 5
+best=3 i=1 j=2 checksum=9 time=0.000005044
+sw_omp_diagonal 7 3 5
+best=3 i=1 j=2 checksum=12 time=0.000006761
+sw_omp_diagonal 7 4 5
+best=3 i=1 j=2 checksum=15 time=0.000011280
+sw_omp_diagonal 7 5 5
+best=3 i=1 j=2 checksum=24 time=0.000005466
+sw_omp_diagonal 7 6 5
+best=3 i=1 j=2 checksum=27 time=0.000005423
+sw_omp_diagonal 7 7 5
+best=3 i=1 j=2 checksum=36 time=0.000007344
+sw_omp_diagonal 7 8 5
+best=3 i=1 j=2 checksum=42 time=0.000007885
+sw_omp_diagonal 8 1 5
+best=3 i=2 j=1 checksum=6 time=0.000006652
+sw_omp_diagonal 8 2 5
+best=3 i=1 j=2 checksum=12 time=0.000006120
+sw_omp_diagonal 8 3 5
+best=3 i=1 j=2 checksum=15 time=0.000005148
+sw_omp_diagonal 8 4 5
+best=3 i=1 j=2 checksum=21 time=0.000007245
+sw_omp_diagonal 8 5 5
+best=3 i=1 j=2 checksum=30 time=0.000006308
+sw_omp_diagonal 8 6 5
+best=6 i=8 j=6 checksum=39 time=0.000006058
+sw_omp_diagonal 8 7 5
+best=6 i=8 j=6 checksum=48 time=0.000007730
+sw_omp_diagonal 8 8 5
+best=6 i=8 j=6 checksum=54 time=0.000008175
+PASS: 4 public cases, 64 ID 5 oracle comparisons, and 4 invalid inputs

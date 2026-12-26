@@ -1,0 +1,17 @@
+best=54 i=1945 j=5693 checksum=238122780 time=0.014433920
+Collecting data...
+Generating '/tmp/nsys-report-4ed5.qdstrm'
+
+[1/1] [0%                          ] fastest_cuda_trace.nsys-rep
+[1/1] [0%                          ] fastest_cuda_trace.nsys-rep
+[1/1] [===============66%          ] fastest_cuda_trace.nsys-rep
+[1/1] [================68%         ] fastest_cuda_trace.nsys-rep
+[1/1] [================71%         ] fastest_cuda_trace.nsys-rep
+[1/1] [==================76%       ] fastest_cuda_trace.nsys-rep
+[1/1] [===================81%      ] fastest_cuda_trace.nsys-rep
+[1/1] [===================82%      ] fastest_cuda_trace.nsys-rep
+[1/1] [====================83%     ] fastest_cuda_trace.nsys-rep
+[1/1] [========================100%] fastest_cuda_trace.nsys-rep
+[1/1] [========================100%] fastest_cuda_trace.nsys-rep
+Generated:
+	/content/smith-waterman/logs/cuda/20261226T131512Z/fastest_cuda_trace.nsys-rep

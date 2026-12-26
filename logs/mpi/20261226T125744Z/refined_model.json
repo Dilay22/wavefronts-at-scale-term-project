@@ -1,0 +1,17 @@
+{
+  "alpha_seconds": 2.668481322058772e-07,
+  "beta_seconds_per_byte": 1.6541021330295496e-10,
+  "observed_tiny_message_latency_seconds": 2.660935e-07,
+  "predicted_bh": 15,
+  "method": "Nonnegative least squares minimizing squared relative residuals over the same 25 ping-pong medians. Chosen to preserve small-message latency; no alignment timing is used to fit these constants.",
+  "absolute_error_fit": {
+    "alpha_seconds": 0.0,
+    "beta_seconds_per_byte": 1.4690892781669072e-10,
+    "r2": 0.9951791184947915,
+    "unconstrained_alpha_seconds": -3.0591977033910536e-06,
+    "unconstrained_beta_seconds_per_byte": 1.471824413971519e-10,
+    "method": "Nonnegative least squares on median of five RTT/2 batches per size; all 25 sizes equally weighted",
+    "scope": "Two ranks on one Colab VM; shared-memory transport; not inter-node network latency"
+  },
+  "limitations": "The earlier absolute-error fit is dominated by large messages and hits alpha=0; this is not zero physical latency. Both fits are retained. One core/two hardware threads, message protocol changes, blocking sends and unmodeled CPU contention prevent an exact pipeline model."
+}
