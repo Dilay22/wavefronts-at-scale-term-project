@@ -1,9 +1,0 @@
-{
-  "alpha_seconds": 0.0,
-  "beta_seconds_per_byte": 1.4690892781669072e-10,
-  "r2": 0.9951791184947915,
-  "unconstrained_alpha_seconds": -3.0591977033910536e-06,
-  "unconstrained_beta_seconds_per_byte": 1.471824413971519e-10,
-  "method": "Nonnegative least squares on median of five RTT/2 batches per size; all 25 sizes equally weighted",
-  "scope": "Two ranks on one Colab VM; shared-memory transport; not inter-node network latency"
-}
