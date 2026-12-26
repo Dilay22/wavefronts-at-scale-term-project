@@ -30,9 +30,17 @@ cuda=(R/'logs/cuda/LATEST.txt').read_text().strip();cs=js(cuda+'/summary.json')
 assert cs['correctness_cases']==306 and all(r['returncode']==0 for r in cs['profiling_large']['runs'])
 mpi=(R/'logs/mpi/LATEST.txt').read_text().strip();ms=js(mpi+'/summary.json');assert ms['correctness_cases']==120
 for p in R.glob('scripts/*.py'):compile(p.read_text(),str(p),'exec')
-with zipfile.ZipFile(R/'report/Dilay_Selim_Final_Report.docx') as z:
- tree=ET.fromstring(z.read('word/document.xml'));ns={'m':'http://schemas.openxmlformats.org/officeDocument/2006/math'}
- assert len(tree.findall('.//m:oMath',ns))==7
- assert len(tree.findall('.//m:f',ns))==8
- assert len(tree.findall('.//m:rad',ns))==1
-print('PASS: original and D3 outputs, 50 final runs, all five-run final/D3 medians, throughput, speedups, profiler status, seven native Word equations and Python syntax.')
+report = R / 'report/Dilay_Selim_Final_Report.docx'
+
+if report.is_file():
+    with zipfile.ZipFile(report) as z:
+        tree = ET.fromstring(z.read('word/document.xml'))
+        ns = {'m': 'http://schemas.openxmlformats.org/officeDocument/2006/math'}
+        assert len(tree.findall('.//m:oMath', ns)) == 7
+        assert len(tree.findall('.//m:f', ns)) == 8
+        assert len(tree.findall('.//m:rad', ns)) == 1
+    print('PASS: Word equation verification.')
+else:
+    print('SKIP: Word report is submitted separately.')
+
+print('PASS: original and D3 outputs, 50 final runs, all five-run final/D3 medians, throughput, speedups, profiler status and Python syntax.')
