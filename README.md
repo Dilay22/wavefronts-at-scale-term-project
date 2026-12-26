@@ -57,7 +57,7 @@ Each program prints `best=... i=... j=... checksum=... time=...`.
 
 - `logs/`: raw results behind the numbers in my report
 - `plots/`: report figures (`python3 scripts/make_figures.py` recreates them)
-- `report/`: final report (PDF and Word)
+
 
 
 I used AI tools in this project. Details are in Appendix A of the report.
